@@ -1,7 +1,7 @@
 # When do the edges of a dissolution specification speak for the lots in between? — code
 
 Code for the tutorial *When Do the Edges of a Dissolution Specification Speak for the Lots in Between? A Tutorial on
-Shape Premises, Worst Admitted Lots and a Check Against Profile Data* (Y. Arai, 2026, submitted to *The AAPS Journal*).
+Shape Premises, Worst Admitted Lots and a Check Against Profile Data* (Y. Arai, 2026, manuscript in preparation; the figures follow the style of *The AAPS Journal*).
 
 Self-contained Python scripts (NumPy and SciPy, with the HiGHS linear-programming solver in SciPy; Matplotlib and Pillow
 for the figures) produce every number, table and figure of the paper and of its Supplemental 1. For a stated dissolution
@@ -15,7 +15,7 @@ a measured profile from the closest time-stretched copy of the target, and the b
   its output, where it is used in the paper (tables, figures, sections), and the run time of the longer ones.
 - `code/data/nihs/` — the marketed-product dissolution curves (water) taken from the vector figures of the Japanese
   generic-drug quality review, with the extraction script.
-- `figures/aapsj/` — Figs. 1–4 and the graphical abstract as submitted (PNG, 1200 dpi).
+- `figures/aapsj/` — Figs. 1–4 and the graphical abstract as prepared (PNG, 1200 dpi).
 
 ## Run
 
