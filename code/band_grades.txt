@@ -1,0 +1,33 @@
+Public limits and narrow bands around the originator: P3 (stretched originator) and Weibull ranges, Cmax / originator.
+bezafibrate ER tab
+  public | P3 0.8994 - 1.1491 (edge ratio 1.278) | W 0.7321 - 1.4179 (max at t0 0.00 tau 2.57 beta 3.39) | W beta<=1 0.7321 - 1.2672
+  band10 | P3 0.8817 - 1.0826 (edge ratio 1.228) | W 0.8082 - 1.4044 (max at t0 0.00 tau 2.81 beta 3.45) | W beta<=1 0.8082 - 1.1695
+  band5  | P3 0.9439 - 1.0454 (edge ratio 1.108) | W 0.8743 - 1.1044 (max at t0 0.95 tau 2.51 beta 1.16) | W beta<=1 0.8927 - 1.0564
+diclofenac ER cap
+  public | P3 0.9214 - 1.1746 (edge ratio 1.275) | W 0.7073 - 1.4678 (max at t0 0.00 tau 1.14 beta 2.20) | W beta<=1 0.7073 - 1.3351
+  band10 | P3 0.8577 - 1.0714 (edge ratio 1.249) | W 0.7023 - 1.2630 (max at t0 0.00 tau 1.40 beta 1.57) | W beta<=1 0.7023 - 1.1554
+  band5  | P3 0.9594 - 1.0367 (edge ratio 1.081) | W 0.7877 - 0.9841 (max at t0 0.12 tau 1.68 beta 0.89) | W beta<=1 0.7877 - 0.9841
+nifedipine L tab
+  public | P3 0.8626 - 1.3017 (edge ratio 1.509) | W 0.7530 - 1.9710 (max at t0 0.00 tau 0.98 beta 2.23) | W beta<=1 0.7530 - 1.7991
+  band10 | P3 0.8552 - 1.0927 (edge ratio 1.278) | W 0.7666 - 1.3556 (max at t0 0.46 tau 0.92 beta 0.44) | W beta<=1 0.7666 - 1.3556
+  band5  | P3 0.9331 - 1.0481 (edge ratio 1.123) | W 0.8653 - 1.2061 (max at t0 0.42 tau 1.48 beta 0.41) | W beta<=1 0.8653 - 1.2061
+propranolol ER cap
+  public | P3 0.8033 - 1.2585 (edge ratio 1.567) | W 0.7590 - 1.8151 (max at t0 0.00 tau 4.91 beta 2.69) | W beta<=1 0.7590 - 1.5820
+  band10 | P3 0.8433 - 1.1689 (edge ratio 1.386) | W 0.7994 - 1.5934 (max at t0 0.00 tau 5.26 beta 2.07) | W beta<=1 0.7994 - 1.4288
+  band5  | P3 0.9225 - 1.0794 (edge ratio 1.170) | W 0.8948 - 1.3154 (max at t0 0.00 tau 5.89 beta 1.50) | W beta<=1 0.8948 - 1.2483
+disopyramide ER tab
+  public | P3 0.8990 - 1.3034 (edge ratio 1.450) | W 0.8560 - 1.4639 (max at t0 0.00 tau 2.92 beta 1.70) | W beta<=1 0.8560 - 1.3679
+  band10 | P3 0.8946 - 1.1409 (edge ratio 1.275) | W 0.9121 - 1.2586 (max at t0 0.56 tau 2.90 beta 0.92) | W beta<=1 0.9121 - 1.2586
+  band5  | P3 0.9482 - 1.0844 (edge ratio 1.144) | W 0.9811 - 1.1446 (max at t0 0.22 tau 3.87 beta 0.90) | W beta<=1 0.9811 - 1.1446
+diltiazem ER cap
+  public | P3 0.7240 - 1.0870 (edge ratio 1.501) | W 0.6380 - 1.2982 (max at t0 0.00 tau 6.57 beta 2.50) | W beta<=1 0.6599 - 1.0214
+  band10 | P3 0.8959 - 1.0902 (edge ratio 1.217) | W 0.7095 - 1.2675 (max at t0 0.00 tau 6.57 beta 2.34) | W beta<=1 0.7372 - 1.0204
+  band5  | P3 0.9508 - 1.0483 (edge ratio 1.103) | W 0.7997 - 1.0408 (max at t0 0.00 tau 7.46 beta 1.63) | W beta<=1 0.8562 - 0.9150
+valproate ER tab A
+  public | P3 0.9218 - 1.0999 (edge ratio 1.193) | W 0.8075 - 1.4032 (max at t0 0.00 tau 5.94 beta 4.60) | W beta<=1 0.8075 - 1.2113
+  band10 | P3 0.9333 - 1.0608 (edge ratio 1.137) | W 0.8360 - 1.1981 (max at t0 3.23 tau 3.15 beta 1.29) | W beta<=1 0.8402 - 1.1363
+  band5  | P3 0.9665 - 1.0320 (edge ratio 1.068) | W 0.9167 - 1.0902 (max at t0 0.00 tau 7.83 beta 2.24) | W beta<=1 0.9238 - 1.0485
+theophylline ER tab (3)
+  public | P3 0.9440 - 1.2571 (edge ratio 1.332) | W 0.9143 - 1.6116 (max at t0 0.00 tau 9.76 beta 2.04) | W beta<=1 0.9143 - 1.4428
+  band10 | P3 0.9024 - 1.1113 (edge ratio 1.231) | W 0.9143 - 1.3355 (max at t0 2.52 tau 8.07 beta 0.97) | W beta<=1 0.9143 - 1.3355
+  band5  | P3 0.9552 - 1.0567 (edge ratio 1.106) | W 0.9798 - 1.1853 (max at t0 1.33 tau 10.75 beta 0.98) | W beta<=1 0.9798 - 1.1853

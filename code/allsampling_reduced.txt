@@ -1,0 +1,16 @@
+Any shape, supremum in continuous time (Cmax / originator; t* in h). all = limits at all sampling times up to
+the last specification time; spec = the three specification times (zero width); public = the public limits.
+bezafibrate ER tab       | all w0: 1.1110 (t* 6.44) | all w5: 1.2236 (t* 6.49) | all w10: 1.3207 (t* 6.44) | spec w0: 1.3569 (t* 4.32) | public: 1.4918 (t* 4.32)
+diclofenac ER cap        | all w0: 1.1674 (t* 2.48) | all w5: 1.2756 (t* 2.51) | all w10: 1.3847 (t* 2.54) | spec w0: 1.4393 (t* 2.02) | public: 1.6204 (t* 2.05)
+nifedipine L tab         | all w0: 1.1179 (t* 1.69) | all w5: 1.2558 (t* 1.71) | all w10: 1.4027 (t* 2.20) | spec w0: 1.8665 (t* 1.50) | public: 2.2270 (t* 1.52)
+propranolol ER cap       | all w0: 1.2162 (t* 6.71) | all w5: 1.4052 (t* 12.92) | all w10: 1.5856 (t* 6.79) | spec w0: 2.1594 (t* 6.28) | public: 2.3581 (t* 6.34)
+disopyramide ER tab      | all w0: 1.1750 (t* 11.36) | all w5: 1.2377 (t* 11.04) | all w10: 1.3269 (t* 9.08) | spec w0: 1.3504 (t* 5.75) | public: 1.6078 (t* 5.91)
+diltiazem ER cap         | all w0: 1.1771 (t* 13.08) | all w5: 1.2688 (t* 11.15) | all w10: 1.4032 (t* 11.21) | spec w0: 1.5912 (t* 8.74) | public: 1.6448 (t* 8.89)
+valproate ER tab A       | all w0: 1.2182 (t* 12.55) | all w5: 1.2620 (t* 10.52) | all w10: 1.3728 (t* 10.54) | spec w0: 1.3682 (t* 6.83) | public: 1.5872 (t* 6.85)
+theophylline ER tab (3)  | all w0: 1.6320 (t* 13.17) | all w5: 1.8265 (t* 13.18) | all w10: 2.0188 (t* 13.20) | spec w0: 1.8743 (t* 11.31) | public: 2.4183 (t* 11.40)
+
+Summary over seven products: range (number above 1.25)
+  spec w 0: 1.35-1.87 (7)  [1.3504, 1.8743]
+  all  w 0: 1.11-1.63 (1)  [1.1110, 1.6320]
+  all  w 5: 1.22-1.83 (5)  [1.2236, 1.8265]
+  all  w10: 1.32-2.02 (7)  [1.3207, 2.0188]

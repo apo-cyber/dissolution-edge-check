@@ -1,0 +1,11 @@
+Lamotrigine, f2 premise against the medium lot at 1, 2, 3, 4, 6, 9, 12, 18 h; medium-lot Cmax 3709 ng/mL (300 mg)
+Highest Cmax (continuous time, reduction to the values at the sampling times, 150 starts per interval):
+  f2>=50 max: 1.849 (peak just after 9 h; F at 1, 2, 3, 4, 6, 9, 12, 18 h = [2.2, 4.7, 4.7, 4.7, 4.7, 31.9, 70.2, 80.0])
+     by interval of the peak: [0.437, 0.437, 1.216, 1.306, 1.433, 1.662, 1.849, 1.809, 1.429]
+     direct check of that lot (step 0.0025 h after 9 h): Cmax / medium 1.849, f2 50.00
+  f2>=65 max: 1.618 (peak just after 9 h; F at 1, 2, 3, 4, 6, 9, 12, 18 h = [3.3, 10.0, 11.5, 11.5, 11.5, 31.9, 62.4, 80.0])
+     by interval of the peak: [0.437, 0.437, 0.944, 0.989, 1.098, 1.347, 1.618, 1.617, 1.231]
+     direct check of that lot (step 0.0025 h after 9 h): Cmax / medium 1.618, f2 65.00
+Lowest Cmax (SLSQP over release increments on a 0.25 h grid, 10 starts; an upper bound on the minimum):
+  f2>=50 min: 0.888 (f2 of the lot 50.0; F at 2, 4, 6, 9, 12, 18 h = [10.0, 30.9, 34.4, 44.4, 55.0, 80.0])
+  f2>=65 min: 0.907 (f2 of the lot 65.0; F at 2, 4, 6, 9, 12, 18 h = [10.0, 20.4, 25.7, 40.6, 53.5, 80.0])

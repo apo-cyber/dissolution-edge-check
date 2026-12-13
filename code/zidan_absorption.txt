@@ -1,0 +1,4 @@
+no absorption step (paper)  : fast 1.081, slow 0.913 | any shape 2.004 | Weibull family 0/25/50 % 1.090 / 1.210 / 1.310 | Weibull beta<=6 no lag 1.577
+ka = 2 /h                   : fast 1.079, slow 0.914 | any shape 1.619 | Weibull family 0/25/50 % 1.090 / 1.206 / 1.301 | Weibull beta<=6 no lag 1.500
+ka = 1 /h                   : fast 1.072, slow 0.917 | any shape 1.449 | Weibull family 0/25/50 % 1.088 / 1.195 / 1.274 | Weibull beta<=6 no lag 1.394
+ka = 0.5 /h                 : fast 1.057, slow 0.927 | any shape 1.264 | Weibull family 0/25/50 % 1.078 / 1.155 / 1.195 | Weibull beta<=6 no lag 1.243

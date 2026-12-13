@@ -1,0 +1,8 @@
+PL edges: slow / fast = 0.8420
+any shape (grid 300): sup / fast edge = 1.5215
+any shape (grid 600): sup / fast edge = 1.5238
+  worst any-shape profile, masses: 0.200 at 0.99 h, 0.500 at 3.68 h, 0.300 at 4.03 h
+concave, no burst (608 cells): sup / fast edge = 1.2972
+concave, no burst (304 cells): sup / fast edge = 1.2972
+  worst concave profile F at 1, 2, 4, 6, 8, 12 h: [0.2, 0.367, 0.7, 1.0, 1.0, 1.0]
+Weibull with lag (SLSQP, lower bound): max / fast edge = 1.0921

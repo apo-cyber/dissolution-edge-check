@@ -1,0 +1,25 @@
+Stretched-target premise with release complete by S_MAX: is Cmax still non-increasing along the chain?
+bezafibrate ER tab       | public | theta 0.664-1.255 (133 values) | edges 0.8994, 1.1491 | R 1.277678 | family 0.8994-1.1491 (lowest at theta 1.255) | largest rise -1.42e-03 | family within its edges: True
+bezafibrate ER tab       | band10 | theta 0.809-1.306 (151 values) | edges 0.8817, 1.0826 | R 1.227800 | family 0.8817-1.0826 (lowest at theta 1.306) | largest rise +0.00e+00 | family within its edges: True
+bezafibrate ER tab       | band5  | theta 0.893-1.136 (151 values) | edges 0.9439, 1.0454 | R 1.107588 | family 0.9439-1.0454 (lowest at theta 1.136) | largest rise +0.00e+00 | family within its edges: True
+diclofenac ER cap        | public | theta 0.648-1.215 (132 values) | edges 0.9214, 1.1746 | R 1.274730 | family 0.9214-1.1746 (lowest at theta 1.215) | largest rise -6.66e-04 | family within its edges: True
+diclofenac ER cap        | band10 | theta 0.838-1.413 (164 values) | edges 0.8577, 1.0714 | R 1.249156 | family 0.8577-1.0714 (lowest at theta 1.413) | largest rise -6.94e-04 | family within its edges: True
+diclofenac ER cap        | band5  | theta 0.912-1.107 (122 values) | edges 0.9594, 1.0367 | R 1.080552 | family 0.9594-1.0367 (lowest at theta 1.107) | largest rise +0.00e+00 | family within its edges: True
+nifedipine L tab         | public | theta 0.358-1.592 (134 values) | edges 0.8626, 1.3017 | R 1.509034 | family 0.8626-1.3017 (lowest at theta 1.592) | largest rise -1.35e-03 | family within its edges: True
+nifedipine L tab         | band10 | theta 0.750-1.634 (123 values) | edges 0.8552, 1.0927 | R 1.277677 | family 0.8552-1.0927 (lowest at theta 1.634) | largest rise +0.00e+00 | family within its edges: True
+nifedipine L tab         | band5  | theta 0.857-1.241 (232 values) | edges 0.9331, 1.0481 | R 1.123211 | family 0.9331-1.0481 (lowest at theta 1.241) | largest rise +0.00e+00 | family within its edges: True
+propranolol ER cap       | public | theta 0.630-1.500 (136 values) | edges 0.8033, 1.2585 | R 1.566683 | family 0.8033-1.2585 (lowest at theta 1.500) | largest rise -2.21e-03 | family within its edges: True
+propranolol ER cap       | band10 | theta 0.735-1.375 (131 values) | edges 0.8433, 1.1689 | R 1.386224 | family 0.8433-1.1689 (lowest at theta 1.375) | largest rise -1.50e-03 | family within its edges: True
+propranolol ER cap       | band5  | theta 0.858-1.169 (194 values) | edges 0.9225, 1.0794 | R 1.170087 | family 0.9225-1.0794 (lowest at theta 1.169) | largest rise +0.00e+00 | family within its edges: True
+disopyramide ER tab      | public | theta 0.529-1.498 (131 values) | edges 0.8990, 1.3034 | R 1.449807 | family 0.8744-1.3034 (lowest at theta 1.356) | largest rise +2.03e-03 | family within its edges: False
+disopyramide ER tab      | band10 | theta 0.745-1.287 (172 values) | edges 0.8946, 1.1409 | R 1.275365 | family 0.8946-1.1409 (lowest at theta 1.287) | largest rise +0.00e+00 | family within its edges: True
+disopyramide ER tab      | band5  | theta 0.842-1.126 (183 values) | edges 0.9482, 1.0844 | R 1.143683 | family 0.9482-1.0844 (lowest at theta 1.126) | largest rise +0.00e+00 | family within its edges: True
+diltiazem ER cap         | public | theta 0.850-1.695 (145 values) | edges 0.7240, 1.0870 | R 1.501389 | family 0.7240-1.0870 (lowest at theta 1.695) | largest rise +0.00e+00 | family within its edges: True
+diltiazem ER cap         | band10 | theta 0.845-1.217 (229 values) | edges 0.8959, 1.0902 | R 1.216878 | family 0.8959-1.0902 (lowest at theta 1.217) | largest rise +0.00e+00 | family within its edges: True
+diltiazem ER cap         | band5  | theta 0.915-1.096 (114 values) | edges 0.9508, 1.0483 | R 1.102572 | family 0.9508-1.0483 (lowest at theta 1.096) | largest rise +0.00e+00 | family within its edges: True
+valproate ER tab A       | public | theta 0.755-1.239 (156 values) | edges 0.9218, 1.0999 | R 1.193276 | family 0.9218-1.0999 (lowest at theta 1.239) | largest rise +0.00e+00 | family within its edges: True
+valproate ER tab A       | band10 | theta 0.847-1.198 (217 values) | edges 0.9333, 1.0608 | R 1.136577 | family 0.9333-1.0608 (lowest at theta 1.198) | largest rise +0.00e+00 | family within its edges: True
+valproate ER tab A       | band5  | theta 0.918-1.089 (108 values) | edges 0.9665, 1.0320 | R 1.067743 | family 0.9665-1.0320 (lowest at theta 1.089) | largest rise +0.00e+00 | family within its edges: True
+theophylline ER tab (3)  | public | theta 0.633-1.321 (154 values) | edges 0.9440, 1.2571 | R 1.331665 | family 0.8994-1.2571 (lowest at theta 1.251) | largest rise +4.01e-03 | family within its edges: False
+theophylline ER tab (3)  | band10 | theta 0.778-1.243 (147 values) | edges 0.9024, 1.1113 | R 1.231442 | family 0.9024-1.1113 (lowest at theta 1.243) | largest rise -7.35e-04 | family within its edges: True
+theophylline ER tab (3)  | band5  | theta 0.876-1.107 (147 values) | edges 0.9552, 1.0567 | R 1.106237 | family 0.9552-1.0567 (lowest at theta 1.107) | largest rise +0.00e+00 | family within its edges: True

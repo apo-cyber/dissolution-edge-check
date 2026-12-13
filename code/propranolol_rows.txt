@@ -1,0 +1,2 @@
+propranolol ER cap: any shape, +/-5, highest (sup) 2.2971; f2>=65 +/-5 1.5909; f2>=65 PL +/-5 1.3659
+propranolol ER cap: any shape, +/-5, lowest (S_MAX 1.5 L) 0.69712 [LP 0.69523], PL slow 0.882, ST slow 0.923

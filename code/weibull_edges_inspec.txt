@@ -1,0 +1,9 @@
+In-spec Weibull edges (closest in-spec members to the upper and the lower limits). Cmax / originator.
+bezafibrate ER tab       | W edges in spec: slow 0.7672 (dist 0.0 pts; values at times [15. 30. 75.]) | fast 1.0484 (dist 3.3 pts; values at times [41.1 60.  95.9])
+diclofenac ER cap        | W edges in spec: slow 0.7510 (dist 0.0 pts; values at times [15. 35. 80.]) | fast 1.1032 (dist 2.1 pts; values at times [43.1 65.  97. ])
+nifedipine L tab         | W edges in spec: slow 0.8480 (dist 0.0 pts; values at times [20. 35. 70.]) | fast 1.4134 (dist 0.5 pts; values at times [49.7 65.  99.2])
+propranolol ER cap       | W edges in spec: slow 0.8430 (dist 0.0 pts; values at times [15. 35. 85.]) | fast 1.2294 (dist 1.2 pts; values at times [44.1 65.  98.2])
+disopyramide ER tab      | W edges in spec: slow 0.9051 (dist 0.0 pts; values at times [15. 35. 70.]) | fast 1.1843 (dist 6.3 pts; values at times [38.3 65.  91.4])
+diltiazem ER cap         | W edges in spec: slow 0.6486 (dist 0.0 pts; values at times [ 5. 25. 85.]) | fast 0.8542 (dist 4.3 pts; values at times [24.9 55.  94.5])
+valproate ER tab A       | W edges in spec: slow 0.9105 (dist 0.0 pts; values at times [15. 35. 75.]) | fast 1.0756 (dist 2.9 pts; values at times [42.1 65.  95.9])
+theophylline ER tab (3)  | W edges in spec: slow 0.9894 (dist 0.8 pts; values at times [15.  36.4 70. ]) | fast 1.2203 (dist 7.4 pts; values at times [37.2 65.  89.8])

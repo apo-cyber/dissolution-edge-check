@@ -1,0 +1,11 @@
+Lot mean of the worst unimodal in-spec profile with unit-to-unit time-scale spread sigma (log scale).
+product                  | sigma 0.00 | sigma 0.05 | sigma 0.10 | sigma 0.20 | sigma 0.30
+bezafibrate ER tab       | 1.48*      | 1.48*      | 1.47*      | 1.44*      | 1.38*     
+diclofenac ER cap        | 1.59*      | 1.59*      | 1.58*      | 1.55*      | 1.50*     
+nifedipine L tab         | 2.18*      | 2.18*      | 2.17*      | 2.11*      | 2.02*     
+propranolol ER cap       | 2.26*      | 2.24*      | 2.17*      | 1.97*      | 1.79*     
+disopyramide ER tab      | 1.59       | 1.59*      | 1.58*      | 1.57*      | 1.53*     
+diltiazem ER cap         | 1.62*      | 1.61*      | 1.59*      | 1.49*      | 1.37*     
+valproate ER tab A       | 1.56       | 1.53       | 1.47       | 1.36       | 1.26      
+theophylline ER tab (3)  | 2.30*      | 2.25*      | 2.13*      | 1.90*      | 1.75*     
+* = the lot mean no longer meets the specification

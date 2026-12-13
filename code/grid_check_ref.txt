@@ -1,0 +1,9 @@
+bezafibrate ER tab       grid 300 vs 600: max change of ratio 0.0005
+diclofenac ER cap        grid 300 vs 600: max change of ratio 0.0018
+nifedipine L tab         grid 300 vs 600: max change of ratio 0.0060
+propranolol ER cap       grid 300 vs 600: max change of ratio 0.0034
+disopyramide ER tab      grid 300 vs 600: max change of ratio 0.0004
+diltiazem ER cap         grid 300 vs 600: max change of ratio 0.0009
+valproate ER tab A       grid 300 vs 600: max change of ratio 0.0009
+theophylline ER tab (3)  grid 300 vs 600: max change of ratio 0.0011
+largest 0.0060

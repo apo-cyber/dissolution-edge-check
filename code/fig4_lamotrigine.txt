@@ -1,0 +1,6 @@
+medium lot (centre) 1.000
+faster profile of their check 1.096
+Weibull family of the observed lots (+25 %) 1.210
+Weibull without lag, β ≤ 6 1.577
+any shape 2.005
+saved ../figures/fig4_lamotrigine.png

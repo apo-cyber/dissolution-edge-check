@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this archive."
+title: "Code for: When Do the Edges of a Dissolution Specification Speak for the Lots in Between? A Tutorial on Shape Premises, Worst Admitted Lots and a Check Against Profile Data"
+authors:
+  - family-names: Arai
+    given-names: Yasushi
+    orcid: "https://orcid.org/0009-0005-7300-4234"
+    affiliation: "Supply Chain Headquarters, Alfresa Pharma Corporation, Osaka, Japan"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/apo-cyber/dissolution-edge-check"
+keywords:
+  - dissolution specification
+  - in vitro-in vivo correlation
+  - extended release
+  - Cmax
+  - linear programming

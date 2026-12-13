@@ -1,0 +1,3 @@
+equal at the 3 specification times LP 1.872, plotted 1.872
+equal at all 13 sampling times LP 1.627, plotted 1.627
+saved ../figures/fig3_zero_width.png

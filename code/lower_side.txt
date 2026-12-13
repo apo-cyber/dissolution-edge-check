@@ -1,0 +1,45 @@
+Lower side: lowest admitted Cmax / originator (any shape: Cmax of the LP solution on a fine grid [LP bound]),
+PL slow edge and stretched-target slow edge, by S_MAX = factor x last specification time.
+bezafibrate ER tab
+  S_MAX 1.25 L | public: any 0.65570 [0.65531], PL slow 0.8855, ST slow 0.8994 | +/-10: any 0.67419 [0.67379], PL slow 0.8824, ST slow 0.8817 | +/-5: any 0.69459 [0.69419], PL slow 0.8655, ST slow 0.9439
+  S_MAX 1.50 L | public: any 0.58190 [0.58153], PL slow 0.7459, ST slow 0.8994 | +/-10: any 0.62769 [0.62729], PL slow 0.8342, ST slow 0.8817 | +/-5: any 0.68319 [0.68275], PL slow 0.8605, ST slow 0.9439
+  S_MAX 2.00 L | public: any 0.56348 [0.56305], PL slow 0.7407, ST slow 0.8994 | +/-10: any 0.62789 [0.62742], PL slow 0.8319, ST slow 0.8817 | +/-5: any 0.68335 [0.68284], PL slow 0.8597, ST slow 0.9439
+diclofenac ER cap
+  S_MAX 1.25 L | public: any 0.50891 [0.50862], PL slow 0.6209, ST slow 0.9215 | +/-10: any 0.50705 [0.50676], PL slow 0.5878, ST slow 0.8577 | +/-5: any 0.53868 [0.53837], PL slow 0.6517, ST slow 0.9594
+  S_MAX 1.50 L | public: any 0.49739 [0.49705], PL slow 0.6209, ST slow 0.9214 | +/-10: any 0.48082 [0.48050], PL slow 0.5878, ST slow 0.8577 | +/-5: any 0.53954 [0.53918], PL slow 0.6517, ST slow 0.9594
+  S_MAX 2.00 L | public: any 0.49702 [0.49660], PL slow 0.6209, ST slow 0.9215 | +/-10: any 0.48075 [0.48034], PL slow 0.5878, ST slow 0.8577 | +/-5: any 0.53915 [0.53869], PL slow 0.6517, ST slow 0.9594
+nifedipine L tab
+  S_MAX 1.25 L | public: any 0.66675 [0.66471], PL slow 0.7546, ST slow 0.8626 | +/-10: any 0.65894 [0.65692], PL slow 0.7448, ST slow 0.8553 | +/-5: any 0.75419 [0.75188], PL slow 0.8485, ST slow 0.9332
+  S_MAX 1.50 L | public: any 0.66835 [0.66596], PL slow 0.7546, ST slow 0.8626 | +/-10: any 0.66053 [0.65816], PL slow 0.7448, ST slow 0.8553 | +/-5: any 0.75601 [0.75330], PL slow 0.8485, ST slow 0.9331
+  S_MAX 2.00 L | public: any 0.66732 [0.66413], PL slow 0.7546, ST slow 0.8626 | +/-10: any 0.65938 [0.65624], PL slow 0.7447, ST slow 0.8552 | +/-5: any 0.75471 [0.75111], PL slow 0.8483, ST slow 0.9331
+disopyramide ER tab
+  S_MAX 1.25 L | public: any 0.88947 [0.88884], PL slow 1.1347, ST slow 1.0432 | +/-10: any 0.89590 [0.89527], PL slow 1.1120, ST slow 1.0122 | +/-5: any 0.90412 [0.90349], PL slow 1.0757, ST slow 0.9891
+  S_MAX 1.50 L | public: any 0.79996 [0.79937], PL slow 0.9962, ST slow 0.8990 | +/-10: any 0.80564 [0.80504], PL slow 0.9687, ST slow 0.8946 | +/-5: any 0.81270 [0.81209], PL slow 0.9589, ST slow 0.9482
+  S_MAX 2.00 L | public: any 0.69208 [0.69150], PL slow 0.8513, ST slow 0.8346 | +/-10: any 0.74796 [0.74734], PL slow 0.9083, ST slow 0.8946 | +/-5: any 0.80401 [0.80334], PL slow 0.9527, ST slow 0.9482
+diltiazem ER cap
+  S_MAX 1.25 L | public: any 0.44890 [0.44850], PL slow 0.5641, ST slow 0.7240 | +/-10: any 0.47719 [0.47677], PL slow 0.6004, ST slow 0.8959 | +/-5: any 0.51111 [0.51066], PL slow 0.6502, ST slow 0.9508
+  S_MAX 1.50 L | public: any 0.44850 [0.44804], PL slow 0.5641, ST slow 0.7240 | +/-10: any 0.47713 [0.47664], PL slow 0.6003, ST slow 0.8959 | +/-5: any 0.51097 [0.51045], PL slow 0.6502, ST slow 0.9508
+  S_MAX 2.00 L | public: any 0.44871 [0.44812], PL slow 0.5641, ST slow 0.7240 | +/-10: any 0.47741 [0.47678], PL slow 0.6004, ST slow 0.8959 | +/-5: any 0.51142 [0.51075], PL slow 0.6502, ST slow 0.9508
+valproate ER tab A
+  S_MAX 1.25 L | public: any 0.84161 [0.83579], PL slow 1.0961, ST slow 1.0728 | +/-10: any 0.87348 [0.86745], PL slow 1.0812, ST slow 1.0570 | +/-5: any 0.89169 [0.88553], PL slow 1.0412, ST slow 1.0153
+  S_MAX 1.50 L | public: any 0.75219 [0.74676], PL slow 0.9272, ST slow 0.9218 | +/-10: any 0.77456 [0.76897], PL slow 0.9216, ST slow 0.9333 | +/-5: any 0.81929 [0.81338], PL slow 0.9599, ST slow 0.9665
+  S_MAX 2.00 L | public: any 0.68799 [0.68257], PL slow 0.8875, ST slow 0.9218 | +/-10: any 0.74123 [0.73539], PL slow 0.9165, ST slow 0.9333 | +/-5: any 0.81831 [0.81187], PL slow 0.9582, ST slow 0.9665
+theophylline ER tab (3)
+  S_MAX 1.25 L | public: any 0.89260 [0.88823], PL slow 1.2540, ST slow 1.1960 | +/-10: any 0.89408 [0.88970], PL slow 1.1909, ST slow 1.1068 | +/-5: any 0.90349 [0.89906], PL slow 1.1019, ST slow 1.0543
+  S_MAX 1.50 L | public: any 0.79612 [0.79189], PL slow 0.9634, ST slow 0.9440 | +/-10: any 0.79612 [0.79189], PL slow 0.9111, ST slow 0.9024 | +/-5: any 0.81003 [0.80573], PL slow 0.9161, ST slow 0.9552
+  S_MAX 2.00 L | public: any 0.72809 [0.72360], PL slow 0.8952, ST slow 0.8738 | +/-10: any 0.75409 [0.74945], PL slow 0.8845, ST slow 0.9024 | +/-5: any 0.80899 [0.80401], PL slow 0.9161, ST slow 0.9552
+
+Summary over seven products: range of the any-shape minimum (number below 0.80)
+  public | S_MAX 1.25 L: 0.45-0.89 (4) | S_MAX 1.50 L: 0.45-0.80 (7) | S_MAX 2.00 L: 0.45-0.73 (7)
+  +/-10  | S_MAX 1.25 L: 0.48-0.90 (4) | S_MAX 1.50 L: 0.48-0.81 (6) | S_MAX 2.00 L: 0.48-0.75 (7)
+  +/-5   | S_MAX 1.25 L: 0.51-0.90 (4) | S_MAX 1.50 L: 0.51-0.82 (4) | S_MAX 2.00 L: 0.51-0.82 (4)
+  slow edges below 0.80 (PL / ST): public S_MAX 1.25 L: 3 / 1 | public S_MAX 1.50 L: 4 / 1 | public S_MAX 2.00 L: 4 / 1 | +/-5 S_MAX 1.25 L: 2 / 0 | +/-5 S_MAX 1.50 L: 2 / 0 | +/-5 S_MAX 2.00 L: 2 / 0
+
+Lamotrigine (Zidan 2025), lowest admitted Cmax / medium lot:
+  any shape (Fa absorbed by 18 h): min Cmax / medium 0.888 (LP 0.884)
+  PL slow edge 1.092
+  Weibull (fitted ranges): min Cmax / medium 1.002 (tau 12.62, beta 1.34; F at 2, 6, 18 h = [8.1, 30.9, 80.0])
+  Weibull (widened 25 %): min Cmax / medium 1.000 (tau 12.28, beta 1.24; F at 2, 6, 18 h = [9.9, 33.6, 80.0])
+  Weibull (widened 50 %): min Cmax / medium 1.000 (tau 12.31, beta 1.25; F at 2, 6, 18 h = [9.7, 33.4, 80.0])
+  Weibull (beta <= 6, no lag): min Cmax / medium 1.000 (tau 12.27, beta 1.24; F at 2, 6, 18 h = [10.0, 33.8, 80.0])
+  slow lot (outside the PCQS at 18 h): 0.913

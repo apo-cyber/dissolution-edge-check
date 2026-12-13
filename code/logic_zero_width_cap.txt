@@ -1,0 +1,65 @@
+Zero-width spec = reference curve values at the listed times. Cmax range relative to the reference (OK = 0.80-1.25).
+bezafibrate ER tab       | public times | cap none  | 0.74 - 1.36 
+bezafibrate ER tab       | public times | cap 3.0x  | 0.75 - 1.35 
+bezafibrate ER tab       | public times | cap 2.0x  | 0.75 - 1.35 
+bezafibrate ER tab       | public times | cap 1.5x  | 0.75 - 1.35 
+bezafibrate ER tab       | all 10       | cap none  | 0.90 - 1.11 OK
+bezafibrate ER tab       | all 10       | cap 3.0x  | 0.90 - 1.11 OK
+bezafibrate ER tab       | all 10       | cap 2.0x  | 0.91 - 1.11 OK
+bezafibrate ER tab       | all 10       | cap 1.5x  | 0.91 - 1.10 OK
+diclofenac ER cap        | public times | cap none  | 0.61 - 1.44 
+diclofenac ER cap        | public times | cap 3.0x  | 0.62 - 1.42 
+diclofenac ER cap        | public times | cap 2.0x  | 0.62 - 1.41 
+diclofenac ER cap        | public times | cap 1.5x  | 0.63 - 1.40 
+diclofenac ER cap        | all 9        | cap none  | 0.89 - 1.16 OK
+diclofenac ER cap        | all 9        | cap 3.0x  | 0.90 - 1.16 OK
+diclofenac ER cap        | all 9        | cap 2.0x  | 0.91 - 1.15 OK
+diclofenac ER cap        | all 9        | cap 1.5x  | 0.91 - 1.15 OK
+nifedipine L tab         | public times | cap none  | 0.86 - 1.86 
+nifedipine L tab         | public times | cap 3.0x  | 0.87 - 1.83 
+nifedipine L tab         | public times | cap 2.0x  | 0.88 - 1.81 
+nifedipine L tab         | public times | cap 1.5x  | 0.89 - 1.78 
+nifedipine L tab         | all 12       | cap none  | 0.91 - 1.11 OK
+nifedipine L tab         | all 12       | cap 3.0x  | 0.92 - 1.10 OK
+nifedipine L tab         | all 12       | cap 2.0x  | 0.92 - 1.10 OK
+nifedipine L tab         | all 12       | cap 1.5x  | 0.93 - 1.09 OK
+propranolol ER cap       | public times | cap none  | 0.79 - 2.15 
+propranolol ER cap       | public times | cap 3.0x  | 0.83 - 2.04 
+propranolol ER cap       | public times | cap 2.0x  | 0.85 - 1.94 
+propranolol ER cap       | public times | cap 1.5x  | 0.87 - 1.84 
+propranolol ER cap       | all 13       | cap none  | 0.91 - 1.21 OK
+propranolol ER cap       | all 13       | cap 3.0x  | 0.92 - 1.19 OK
+propranolol ER cap       | all 13       | cap 2.0x  | 0.93 - 1.17 OK
+propranolol ER cap       | all 13       | cap 1.5x  | 0.94 - 1.16 OK
+disopyramide ER tab      | public times | cap none  | 0.87 - 1.35 
+disopyramide ER tab      | public times | cap 3.0x  | 0.87 - 1.34 
+disopyramide ER tab      | public times | cap 2.0x  | 0.88 - 1.34 
+disopyramide ER tab      | public times | cap 1.5x  | 0.88 - 1.34 
+disopyramide ER tab      | all 11       | cap none  | 0.92 - 1.17 OK
+disopyramide ER tab      | all 11       | cap 3.0x  | 0.93 - 1.17 OK
+disopyramide ER tab      | all 11       | cap 2.0x  | 0.93 - 1.17 OK
+disopyramide ER tab      | all 11       | cap 1.5x  | 0.93 - 1.16 OK
+diltiazem ER cap         | public times | cap none  | 0.58 - 1.59 
+diltiazem ER cap         | public times | cap 3.0x  | 0.59 - 1.58 
+diltiazem ER cap         | public times | cap 2.0x  | 0.59 - 1.58 
+diltiazem ER cap         | public times | cap 1.5x  | 0.59 - 1.58 
+diltiazem ER cap         | all 13       | cap none  | 0.89 - 1.17 OK
+diltiazem ER cap         | all 13       | cap 3.0x  | 0.89 - 1.17 OK
+diltiazem ER cap         | all 13       | cap 2.0x  | 0.89 - 1.17 OK
+diltiazem ER cap         | all 13       | cap 1.5x  | 0.89 - 1.16 OK
+valproate ER tab A       | public times | cap none  | 0.90 - 1.37 
+valproate ER tab A       | public times | cap 3.0x  | 0.91 - 1.31 
+valproate ER tab A       | public times | cap 2.0x  | 0.92 - 1.28 
+valproate ER tab A       | public times | cap 1.5x  | 0.93 - 1.24 OK
+valproate ER tab A       | all 12       | cap none  | 0.94 - 1.22 OK
+valproate ER tab A       | all 12       | cap 3.0x  | 0.95 - 1.19 OK
+valproate ER tab A       | all 12       | cap 2.0x  | 0.96 - 1.18 OK
+valproate ER tab A       | all 12       | cap 1.5x  | 0.97 - 1.17 OK
+theophylline ER tab (3)  | public times | cap none  | 0.88 - 1.87 
+theophylline ER tab (3)  | public times | cap 3.0x  | 0.89 - 1.84 
+theophylline ER tab (3)  | public times | cap 2.0x  | 0.89 - 1.82 
+theophylline ER tab (3)  | public times | cap 1.5x  | 0.89 - 1.79 
+theophylline ER tab (3)  | all 13       | cap none  | 0.94 - 1.63 
+theophylline ER tab (3)  | all 13       | cap 3.0x  | 0.94 - 1.61 
+theophylline ER tab (3)  | all 13       | cap 2.0x  | 0.94 - 1.59 
+theophylline ER tab (3)  | all 13       | cap 1.5x  | 0.95 - 1.58 

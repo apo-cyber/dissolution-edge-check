@@ -1,0 +1,34 @@
+Edge ratio R = higher / lower edge Cmax, by S_MAX factor. PL = piecewise-linear edges, ST = stretched-target edges.
+bezafibrate ER tab
+  S_MAX 1.25 x L | public PL 1.058 ST 1.278 | +/-10  PL 1.053 ST 1.228 | +/-5   PL 1.059 ST 1.108
+  S_MAX 1.50 x L | public PL 1.256 ST 1.278 | +/-10  PL 1.114 ST 1.228 | +/-5   PL 1.065 ST 1.108
+  S_MAX 2.00 x L | public PL 1.265 ST 1.278 | +/-10  PL 1.117 ST 1.228 | +/-5   PL 1.066 ST 1.108
+diclofenac ER cap
+  S_MAX 1.25 x L | public PL 1.677 ST 1.275 | +/-10  PL 1.473 ST 1.249 | +/-5   PL 1.216 ST 1.081
+  S_MAX 1.50 x L | public PL 1.677 ST 1.275 | +/-10  PL 1.473 ST 1.249 | +/-5   PL 1.216 ST 1.081
+  S_MAX 2.00 x L | public PL 1.677 ST 1.275 | +/-10  PL 1.473 ST 1.249 | +/-5   PL 1.216 ST 1.081
+nifedipine L tab
+  S_MAX 1.25 x L | public PL 1.836 ST 1.509 | +/-10  PL 1.564 ST 1.225 | +/-5   PL 1.248 ST 1.098
+  S_MAX 1.50 x L | public PL 1.836 ST 1.509 | +/-10  PL 1.564 ST 1.278 | +/-5   PL 1.248 ST 1.123
+  S_MAX 2.00 x L | public PL 1.836 ST 1.509 | +/-10  PL 1.564 ST 1.374 | +/-5   PL 1.248 ST 1.179
+disopyramide ER tab
+  S_MAX 1.25 x L | public PL 1.013 ST 1.301 | +/-10  PL 1.017 ST 1.106 | +/-5   PL 1.028 ST 1.113
+  S_MAX 1.50 x L | public PL 1.154 ST 1.450 | +/-10  PL 1.129 ST 1.275 | +/-5   PL 1.091 ST 1.144
+  S_MAX 2.00 x L | public PL 1.350 ST 1.537 | +/-10  PL 1.203 ST 1.329 | +/-5   PL 1.097 ST 1.144
+diltiazem ER cap
+  S_MAX 1.25 x L | public PL 1.416 ST 1.501 | +/-10  PL 1.359 ST 1.217 | +/-5   PL 1.165 ST 1.103
+  S_MAX 1.50 x L | public PL 1.416 ST 1.501 | +/-10  PL 1.359 ST 1.217 | +/-5   PL 1.165 ST 1.103
+  S_MAX 2.00 x L | public PL 1.416 ST 1.501 | +/-10  PL 1.359 ST 1.217 | +/-5   PL 1.165 ST 1.102
+valproate ER tab A
+  S_MAX 1.25 x L | public PL 1.024 ST 1.054 | +/-10  PL 1.003 ST 1.020 | +/-5   PL 1.001 ST 1.024
+  S_MAX 1.50 x L | public PL 1.155 ST 1.193 | +/-10  PL 1.176 ST 1.137 | +/-5   PL 1.086 ST 1.068
+  S_MAX 2.00 x L | public PL 1.207 ST 1.193 | +/-10  PL 1.183 ST 1.136 | +/-5   PL 1.088 ST 1.068
+theophylline ER tab (3)
+  S_MAX 1.25 x L | public PL 1.066 ST 1.150 | +/-10  PL 1.063 ST 1.039 | +/-5   PL 1.058 ST 1.004
+  S_MAX 1.50 x L | public PL 1.233 ST 1.332 | +/-10  PL 1.243 ST 1.231 | +/-5   PL 1.148 ST 1.106
+  S_MAX 2.00 x L | public PL 1.327 ST 1.438 | +/-10  PL 1.280 ST 1.281 | +/-5   PL 1.148 ST 1.112
+
+Counts of products (of 7) meeting the criterion: R <= 1.20 / R <= 1.25
+  S_MAX 1.25 x L | ST public: 2/2 (R 1.05-1.51) | ST +/-10: 3/7 (R 1.02-1.25) | ST +/-5: 7/7 (R 1.00-1.11) | PL public: 4/4 (R 1.01-1.84) | PL +/-10: 4/4 (R 1.00-1.56) | PL +/-5: 5/7 (R 1.00-1.25)
+  S_MAX 1.50 x L | ST public: 1/1 (R 1.19-1.51) | ST +/-10: 1/5 (R 1.14-1.28) | ST +/-5: 7/7 (R 1.07-1.14) | PL public: 2/3 (R 1.15-1.84) | PL +/-10: 3/4 (R 1.11-1.56) | PL +/-5: 5/7 (R 1.07-1.25)
+  S_MAX 2.00 x L | ST public: 1/1 (R 1.19-1.54) | ST +/-10: 1/4 (R 1.14-1.37) | ST +/-5: 7/7 (R 1.07-1.18) | PL public: 0/1 (R 1.21-1.84) | PL +/-10: 2/3 (R 1.12-1.56) | PL +/-5: 5/7 (R 1.07-1.25)

@@ -1,0 +1,25 @@
+Weibull family: edges generated from the family vs the range over its in-spec members. Cmax / originator.
+bezafibrate ER tab       | PL edges slow 0.746 fast 0.937 | W edges slow 0.767 (fit rmse 0.0 pts, t0 0.70 tau 5.21 beta 0.97) fast 1.082 (rmse 2.6 pts, t0 0.00 tau 2.54 beta 1.10)
+                         | public | n  1927 | Cmax 0.733 - 1.401 (coarse 0.735 - 1.391) | max at t0 0.45 tau 2.13 beta 2.54
+                         | band5  | n   103 | Cmax 0.875 - 1.100 (coarse 0.878 - 1.091) | max at t0 0.95 tau 2.52 beta 1.15
+diclofenac ER cap        | PL edges slow 0.621 fast 1.041 | W edges slow 0.751 (fit rmse 0.0 pts, t0 0.27 tau 2.93 beta 0.71) fast 1.130 (rmse 1.7 pts, t0 0.00 tau 1.03 beta 0.76)
+                         | public | n  1084 | Cmax 0.713 - 1.456 (coarse 0.713 - 1.434) | max at t0 0.00 tau 1.15 beta 2.15
+                         | band5  | n    29 | Cmax 0.793 - 0.968 (coarse 0.809 - 0.945) | max at t0 0.07 tau 1.77 beta 0.91
+nifedipine L tab         | PL edges slow 0.755 fast 1.385 | W edges slow 0.848 (fit rmse 0.0 pts, t0 0.41 tau 6.76 beta 0.34) fast 1.422 (rmse 0.5 pts, t0 0.00 tau 0.91 beta 0.62)
+                         | public | n  1116 | Cmax 0.757 - 1.951 (coarse 0.760 - 1.903) | max at t0 0.00 tau 0.98 beta 2.15
+                         | band5  | n    87 | Cmax 0.867 - 1.173 (coarse 0.879 - 1.149) | max at t0 0.38 tau 1.67 beta 0.39
+propranolol ER cap       | PL edges slow 0.729 fast 1.245 | W edges slow 0.843 (fit rmse 0.0 pts, t0 1.45 tau 10.15 beta 0.80) fast 1.248 (rmse 1.0 pts, t0 0.00 tau 4.61 beta 0.87)
+                         | public | n  1038 | Cmax 0.766 - 1.799 (coarse 0.789 - 1.753) | max at t0 0.00 tau 4.94 beta 2.64
+                         | band5  | n    87 | Cmax 0.902 - 1.274 (coarse 0.918 - 1.272) | max at t0 0.45 tau 5.57 beta 1.28
+disopyramide ER tab      | PL edges slow 0.996 fast 1.149 | W edges slow 0.905 (fit rmse 0.0 pts, t0 0.09 tau 7.94 beta 0.84) fast 1.253 (rmse 4.7 pts, t0 0.00 tau 2.31 beta 0.73)
+                         | public | n  1205 | Cmax 0.857 - 1.458 (coarse 0.857 - 1.454) | max at t0 0.00 tau 2.95 beta 1.68
+                         | band5  | n    33 | Cmax 0.982 - 1.140 (coarse 0.988 - 1.133) | max at t0 0.19 tau 3.94 beta 0.90
+diltiazem ER cap         | PL edges slow 0.564 fast 0.799 | W edges slow 0.649 (fit rmse 0.0 pts, t0 0.58 tau 14.26 beta 1.29) fast 0.895 (rmse 3.5 pts, t0 0.00 tau 6.91 beta 0.93)
+                         | public | n   458 | Cmax 0.640 - 1.291 (coarse 0.645 - 1.274) | max at t0 0.00 tau 6.61 beta 2.48
+                         | band5  | n    25 | Cmax 0.802 - 1.023 (coarse 0.809 - 1.017) | max at t0 0.00 tau 7.57 beta 1.59
+valproate ER tab A       | PL edges slow 0.927 fast 1.071 | W edges slow 0.911 (fit rmse 0.0 pts, t0 2.43 tau 7.26 beta 1.18) fast 1.100 (rmse 2.3 pts, t0 0.00 tau 5.62 beta 1.66)
+                         | public | n  2499 | Cmax 0.809 - 1.393 (coarse 0.813 - 1.378) | max at t0 0.53 tau 5.42 beta 4.05
+                         | band5  | n   157 | Cmax 0.920 - 1.087 (coarse 0.923 - 1.078) | max at t0 2.70 tau 4.34 beta 1.25
+theophylline ER tab (3)  | PL edges slow 0.963 fast 1.188 | W edges slow 0.995 (fit rmse 0.5 pts, t0 0.00 tau 20.52 beta 1.14) fast 1.323 (rmse 5.4 pts, t0 0.00 tau 7.90 beta 0.91)
+                         | public | n  1551 | Cmax 0.916 - 1.604 (coarse 0.917 - 1.569) | max at t0 0.00 tau 9.78 beta 2.01
+                         | band5  | n    63 | Cmax 0.983 - 1.163 (coarse 0.992 - 1.148) | max at t0 1.80 tau 10.47 beta 0.87

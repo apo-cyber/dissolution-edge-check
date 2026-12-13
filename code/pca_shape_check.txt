@@ -1,0 +1,141 @@
+Public spec + shape-residual check from PCA of time-scaled reference lots (sig_c 0.15, sig_e 0.01). Cmax relative to the reference; OK = within 0.80-1.25.
+bezafibrate ER tab       | time-scale family inside the public spec: Cmax 0.90 - 1.15
+bezafibrate ER tab       | no shape check (control)                     | 0.58 - 1.49   
+bezafibrate ER tab       | public 3  k=1 (PC share 0.945) q=10%         | 0.63 - 1.49   
+bezafibrate ER tab       | public 3  k=1 (PC share 0.945) q= 5%         | 0.67 - 1.49   
+bezafibrate ER tab       | public 3  k=1 (PC share 0.945) q= 2%         | 0.70 - 1.48   
+bezafibrate ER tab       | public 3  k=2 (PC share 0.985) q=10%         | 0.58 - 1.49   
+bezafibrate ER tab       | public 3  k=2 (PC share 0.985) q= 5%         | 0.59 - 1.49   
+bezafibrate ER tab       | public 3  k=2 (PC share 0.985) q= 2%         | 0.59 - 1.49   
+bezafibrate ER tab       | 5 points  k=1 (PC share 0.943) q=10%         | 0.63 - 1.48   
+bezafibrate ER tab       | 5 points  k=1 (PC share 0.943) q= 5%         | 0.64 - 1.47   
+bezafibrate ER tab       | 5 points  k=1 (PC share 0.943) q= 2%         | 0.66 - 1.46   
+bezafibrate ER tab       | 5 points  k=2 (PC share 0.971) q=10%         | 0.59 - 1.49   
+bezafibrate ER tab       | 5 points  k=2 (PC share 0.971) q= 5%         | 0.59 - 1.49   
+bezafibrate ER tab       | 5 points  k=2 (PC share 0.971) q= 2%         | 0.60 - 1.46   
+bezafibrate ER tab       | all 10    k=1 (PC share 0.943) q=10%         | 0.65 - 1.45   
+bezafibrate ER tab       | all 10    k=1 (PC share 0.943) q= 5%         | 0.70 - 1.43   
+bezafibrate ER tab       | all 10    k=1 (PC share 0.943) q= 2%         | 0.76 - 1.39   
+bezafibrate ER tab       | all 10    k=2 (PC share 0.969) q=10%         | 0.60 - 1.46   
+bezafibrate ER tab       | all 10    k=2 (PC share 0.969) q= 5%         | 0.61 - 1.44   
+bezafibrate ER tab       | all 10    k=2 (PC share 0.969) q= 2%         | 0.62 - 1.42   
+diclofenac ER cap        | time-scale family inside the public spec: Cmax 0.92 - 1.17
+diclofenac ER cap        | no shape check (control)                     | 0.50 - 1.62   
+diclofenac ER cap        | public 3  k=1 (PC share 0.955) q=10%         | 0.50 - 1.61   
+diclofenac ER cap        | public 3  k=1 (PC share 0.955) q= 5%         | 0.51 - 1.58   
+diclofenac ER cap        | public 3  k=1 (PC share 0.955) q= 2%         | 0.52 - 1.53   
+diclofenac ER cap        | public 3  k=2 (PC share 0.981) q=10%         | 0.50 - 1.61   
+diclofenac ER cap        | public 3  k=2 (PC share 0.981) q= 5%         | 0.50 - 1.60   
+diclofenac ER cap        | public 3  k=2 (PC share 0.981) q= 2%         | 0.50 - 1.59   
+diclofenac ER cap        | 5 points  k=1 (PC share 0.800) q=10%         | 0.55 - 1.57   
+diclofenac ER cap        | 5 points  k=1 (PC share 0.800) q= 5%         | 0.63 - 1.56   
+diclofenac ER cap        | 5 points  k=1 (PC share 0.800) q= 2%         | 0.68 - 1.51   
+diclofenac ER cap        | 5 points  k=2 (PC share 0.959) q=10%         | 0.52 - 1.58   
+diclofenac ER cap        | 5 points  k=2 (PC share 0.959) q= 5%         | 0.54 - 1.57   
+diclofenac ER cap        | 5 points  k=2 (PC share 0.959) q= 2%         | 0.57 - 1.51   
+diclofenac ER cap        | all 9     k=1 (PC share 0.854) q=10%         | 0.56 - 1.57   
+diclofenac ER cap        | all 9     k=1 (PC share 0.854) q= 5%         | 0.63 - 1.55   
+diclofenac ER cap        | all 9     k=1 (PC share 0.854) q= 2%         | 0.69 - 1.45   
+diclofenac ER cap        | all 9     k=2 (PC share 0.959) q=10%         | 0.53 - 1.58   
+diclofenac ER cap        | all 9     k=2 (PC share 0.959) q= 5%         | 0.58 - 1.55   
+diclofenac ER cap        | all 9     k=2 (PC share 0.959) q= 2%         | 0.64 - 1.50   
+nifedipine L tab         | time-scale family inside the public spec: Cmax 0.86 - 1.29
+nifedipine L tab         | no shape check (control)                     | 0.67 - 2.22   
+nifedipine L tab         | public 3  k=1 (PC share 0.904) q=10%         | 0.67 - 2.20   
+nifedipine L tab         | public 3  k=1 (PC share 0.904) q= 5%         | 0.67 - 2.18   
+nifedipine L tab         | public 3  k=1 (PC share 0.904) q= 2%         | 0.67 - 2.17   
+nifedipine L tab         | public 3  k=2 (PC share 0.959) q=10%         | 0.67 - 2.19   
+nifedipine L tab         | public 3  k=2 (PC share 0.959) q= 5%         | 0.67 - 2.18   
+nifedipine L tab         | public 3  k=2 (PC share 0.959) q= 2%         | 0.67 - 2.17   
+nifedipine L tab         | 5 points  k=1 (PC share 0.880) q=10%         | 0.67 - 2.06   
+nifedipine L tab         | 5 points  k=1 (PC share 0.880) q= 5%         | 0.68 - 2.02   
+nifedipine L tab         | 5 points  k=1 (PC share 0.880) q= 2%         | 0.70 - 1.94   
+nifedipine L tab         | 5 points  k=2 (PC share 0.911) q=10%         | 0.67 - 2.07   
+nifedipine L tab         | 5 points  k=2 (PC share 0.911) q= 5%         | 0.68 - 2.01   
+nifedipine L tab         | 5 points  k=2 (PC share 0.911) q= 2%         | 0.69 - 1.93   
+nifedipine L tab         | all 12    k=1 (PC share 0.858) q=10%         | 0.67 - 1.92   
+nifedipine L tab         | all 12    k=1 (PC share 0.858) q= 5%         | 0.68 - 1.71   
+nifedipine L tab         | all 12    k=1 (PC share 0.858) q= 2%         | 0.72 - 1.58   
+nifedipine L tab         | all 12    k=2 (PC share 0.887) q=10%         | 0.67 - 1.88   
+nifedipine L tab         | all 12    k=2 (PC share 0.887) q= 5%         | 0.68 - 1.71   
+nifedipine L tab         | all 12    k=2 (PC share 0.887) q= 2%         | 0.71 - 1.59   
+disopyramide ER tab      | time-scale family inside the public spec: Cmax 0.90 - 1.28
+disopyramide ER tab      | no shape check (control)                     | 0.80 - 1.61   
+disopyramide ER tab      | public 3  k=1 (PC share 0.933) q=10%         | 0.81 - 1.60   
+disopyramide ER tab      | public 3  k=1 (PC share 0.933) q= 5%         | 0.82 - 1.60   
+disopyramide ER tab      | public 3  k=1 (PC share 0.933) q= 2%         | 0.82 - 1.59   
+disopyramide ER tab      | public 3  k=2 (PC share 0.976) q=10%         | 0.80 - 1.61   
+disopyramide ER tab      | public 3  k=2 (PC share 0.976) q= 5%         | 0.81 - 1.61   
+disopyramide ER tab      | public 3  k=2 (PC share 0.976) q= 2%         | 0.81 - 1.60   
+disopyramide ER tab      | 5 points  k=1 (PC share 0.921) q=10%         | 0.81 - 1.58   
+disopyramide ER tab      | 5 points  k=1 (PC share 0.921) q= 5%         | 0.81 - 1.49   
+disopyramide ER tab      | 5 points  k=1 (PC share 0.921) q= 2%         | 0.82 - 1.45   
+disopyramide ER tab      | 5 points  k=2 (PC share 0.956) q=10%         | 0.81 - 1.59   
+disopyramide ER tab      | 5 points  k=2 (PC share 0.956) q= 5%         | 0.81 - 1.58   
+disopyramide ER tab      | 5 points  k=2 (PC share 0.956) q= 2%         | 0.82 - 1.51   
+disopyramide ER tab      | all 11    k=1 (PC share 0.921) q=10%         | 0.82 - 1.52   
+disopyramide ER tab      | all 11    k=1 (PC share 0.921) q= 5%         | 0.82 - 1.47   
+disopyramide ER tab      | all 11    k=1 (PC share 0.921) q= 2%         | 0.83 - 1.40   
+disopyramide ER tab      | all 11    k=2 (PC share 0.946) q=10%         | 0.82 - 1.56   
+disopyramide ER tab      | all 11    k=2 (PC share 0.946) q= 5%         | 0.82 - 1.52   
+disopyramide ER tab      | all 11    k=2 (PC share 0.946) q= 2%         | 0.83 - 1.45   
+diltiazem ER cap         | time-scale family inside the public spec: Cmax 0.73 - 1.09
+diltiazem ER cap         | no shape check (control)                     | 0.45 - 1.64   
+diltiazem ER cap         | public 3  k=1 (PC share 0.924) q=10%         | 0.47 - 1.64   
+diltiazem ER cap         | public 3  k=1 (PC share 0.924) q= 5%         | 0.50 - 1.63   
+diltiazem ER cap         | public 3  k=1 (PC share 0.924) q= 2%         | 0.52 - 1.61   
+diltiazem ER cap         | public 3  k=2 (PC share 0.986) q=10%         | 0.45 - 1.64   
+diltiazem ER cap         | public 3  k=2 (PC share 0.986) q= 5%         | 0.45 - 1.63   
+diltiazem ER cap         | public 3  k=2 (PC share 0.986) q= 2%         | 0.46 - 1.62   
+diltiazem ER cap         | 5 points  k=1 (PC share 0.930) q=10%         | 0.46 - 1.58   
+diltiazem ER cap         | 5 points  k=1 (PC share 0.930) q= 5%         | 0.49 - 1.56   
+diltiazem ER cap         | 5 points  k=1 (PC share 0.930) q= 2%         | 0.52 - 1.51   
+diltiazem ER cap         | 5 points  k=2 (PC share 0.975) q=10%         | 0.45 - 1.58   
+diltiazem ER cap         | 5 points  k=2 (PC share 0.975) q= 5%         | 0.45 - 1.55   
+diltiazem ER cap         | 5 points  k=2 (PC share 0.975) q= 2%         | 0.46 - 1.53   
+diltiazem ER cap         | all 13    k=1 (PC share 0.908) q=10%         | 0.57 - 1.53   
+diltiazem ER cap         | all 13    k=1 (PC share 0.908) q= 5%         | 0.65 - 1.41   
+diltiazem ER cap         | all 13    k=1 (PC share 0.908) q= 2%         | 0.73 - 1.34   
+diltiazem ER cap         | all 13    k=2 (PC share 0.970) q=10%         | 0.45 - 1.54   
+diltiazem ER cap         | all 13    k=2 (PC share 0.970) q= 5%         | 0.46 - 1.45   
+diltiazem ER cap         | all 13    k=2 (PC share 0.970) q= 2%         | 0.46 - 1.35   
+valproate ER tab A       | time-scale family inside the public spec: Cmax 0.92 - 1.10
+valproate ER tab A       | no shape check (control)                     | 0.75 - 1.59   
+valproate ER tab A       | public 3  k=1 (PC share 0.930) q=10%         | 0.79 - 1.58   
+valproate ER tab A       | public 3  k=1 (PC share 0.930) q= 5%         | 0.82 - 1.56   
+valproate ER tab A       | public 3  k=1 (PC share 0.930) q= 2%         | 0.84 - 1.54   
+valproate ER tab A       | public 3  k=2 (PC share 0.994) q=10%         | 0.75 - 1.59   
+valproate ER tab A       | public 3  k=2 (PC share 0.994) q= 5%         | 0.75 - 1.59   
+valproate ER tab A       | public 3  k=2 (PC share 0.994) q= 2%         | 0.76 - 1.59   
+valproate ER tab A       | 5 points  k=1 (PC share 0.923) q=10%         | 0.81 - 1.58   
+valproate ER tab A       | 5 points  k=1 (PC share 0.923) q= 5%         | 0.84 - 1.55   
+valproate ER tab A       | 5 points  k=1 (PC share 0.923) q= 2%         | 0.86 - 1.53   
+valproate ER tab A       | 5 points  k=2 (PC share 0.982) q=10%         | 0.77 - 1.59   
+valproate ER tab A       | 5 points  k=2 (PC share 0.982) q= 5%         | 0.78 - 1.59   
+valproate ER tab A       | 5 points  k=2 (PC share 0.982) q= 2%         | 0.79 - 1.58   
+valproate ER tab A       | all 12    k=1 (PC share 0.940) q=10%         | 0.83 - 1.52   
+valproate ER tab A       | all 12    k=1 (PC share 0.940) q= 5%         | 0.85 - 1.45   
+valproate ER tab A       | all 12    k=1 (PC share 0.940) q= 2%         | 0.86 - 1.38   
+valproate ER tab A       | all 12    k=2 (PC share 0.975) q=10%         | 0.79 - 1.54   
+valproate ER tab A       | all 12    k=2 (PC share 0.975) q= 5%         | 0.80 - 1.46   
+valproate ER tab A       | all 12    k=2 (PC share 0.975) q= 2%         | 0.82 - 1.39   
+theophylline ER tab (3)  | time-scale family inside the public spec: Cmax 0.90 - 1.25
+theophylline ER tab (3)  | no shape check (control)                     | 0.80 - 2.42   
+theophylline ER tab (3)  | public 3  k=1 (PC share 0.818) q=10%         | 0.80 - 2.37   
+theophylline ER tab (3)  | public 3  k=1 (PC share 0.818) q= 5%         | 0.80 - 2.30   
+theophylline ER tab (3)  | public 3  k=1 (PC share 0.818) q= 2%         | 0.81 - 2.24   
+theophylline ER tab (3)  | public 3  k=2 (PC share 0.981) q=10%         | 0.80 - 2.42   
+theophylline ER tab (3)  | public 3  k=2 (PC share 0.981) q= 5%         | 0.80 - 2.42   
+theophylline ER tab (3)  | public 3  k=2 (PC share 0.981) q= 2%         | 0.81 - 2.41   
+theophylline ER tab (3)  | 5 points  k=1 (PC share 0.764) q=10%         | 0.80 - 2.25   
+theophylline ER tab (3)  | 5 points  k=1 (PC share 0.764) q= 5%         | 0.81 - 2.18   
+theophylline ER tab (3)  | 5 points  k=1 (PC share 0.764) q= 2%         | 0.82 - 2.13   
+theophylline ER tab (3)  | 5 points  k=2 (PC share 0.947) q=10%         | 0.80 - 2.42   
+theophylline ER tab (3)  | 5 points  k=2 (PC share 0.947) q= 5%         | 0.81 - 2.42   
+theophylline ER tab (3)  | 5 points  k=2 (PC share 0.947) q= 2%         | 0.81 - 2.40   
+theophylline ER tab (3)  | all 13    k=1 (PC share 0.834) q=10%         | 0.81 - 2.05   
+theophylline ER tab (3)  | all 13    k=1 (PC share 0.834) q= 5%         | 0.82 - 1.94   
+theophylline ER tab (3)  | all 13    k=1 (PC share 0.834) q= 2%         | 0.84 - 1.91   
+theophylline ER tab (3)  | all 13    k=2 (PC share 0.929) q=10%         | 0.81 - 2.33   
+theophylline ER tab (3)  | all 13    k=2 (PC share 0.929) q= 5%         | 0.81 - 2.31   
+theophylline ER tab (3)  | all 13    k=2 (PC share 0.929) q= 2%         | 0.82 - 2.26   

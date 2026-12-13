@@ -1,0 +1,25 @@
+Concave profiles in the narrow bands: highest Cmax / originator.
+bezafibrate ER tab
+  +/- 5: concave, no burst 1.1469
+  +/-10: concave, no burst 1.2415
+diclofenac ER cap
+  +/- 5: concave, no burst 1.2308
+  +/-10: concave, no burst 1.4012
+nifedipine L tab
+  +/- 5: concave, no burst 1.4563
+  +/-10: concave, no burst 1.7221
+propranolol ER cap
+  +/- 5: concave, no burst 1.5395
+  +/-10: concave, no burst 1.6138
+disopyramide ER tab
+  +/- 5: concave, no burst 1.2327
+  +/-10: concave, no burst 1.3823
+diltiazem ER cap
+  +/- 5: concave, no burst 1.1463
+  +/-10: concave, no burst 1.2032
+valproate ER tab A
+  +/- 5: concave, no burst 1.0964
+  +/-10: concave, no burst 1.1409
+theophylline ER tab (3)
+  +/- 5: concave, no burst 1.3716
+  +/-10: concave, no burst 1.5254

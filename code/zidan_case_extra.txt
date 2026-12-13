@@ -1,0 +1,4 @@
+Weibull without lag, beta <= 6: Cmax / medium from 1.004 (grid) to 1.577 (tau 6.54 h, beta 6.00; F at 2, 6, 18 h = [0.1, 45.0, 100.0])
+Weibull without lag, beta <= 1: no member meets the limits
+stretched medium, limits relaxed by 1 points: theta 0.969-0.984, edges 1.004, 1.009
+stretched medium, limits relaxed by 2 points: theta 0.838-1.003, edges 0.999, 1.051

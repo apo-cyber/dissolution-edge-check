@@ -1,0 +1,78 @@
+A. Originator +/- 5 points at the three specification times, any shape: highest Cmax / originator
+   (supremum, exact reduction). One added time (+/- 5 around the originator) on a 0.5 h grid; then a second.
+  bezafibrate ER tab       | none 1.436 (peak 4.4 h) | best one: 5.5 h -> 1.283 | best second: 6 h -> 1.264
+  diclofenac ER cap        | none 1.529 (peak 2.0 h) | best one: 2.5 h -> 1.337 | best second: 3 h -> 1.296
+  nifedipine L tab         | none 1.989 (peak 1.5 h) | best one: 3.5 h -> 1.538 | best second: 2 h -> 1.390
+  disopyramide ER tab      | none 1.437 (peak 5.8 h) | best one: 7 h -> 1.306 | best second: 4 h -> 1.288
+  diltiazem ER cap         | none 1.615 (peak 8.8 h) | best one: 11 h -> 1.409 | best second: 7.5 h -> 1.380
+  valproate ER tab A       | none 1.458 (peak 6.8 h) | best one: 10 h -> 1.315 | best second: 7.5 h -> 1.278
+  theophylline ER tab (3)  | none 2.041 (peak 11.3 h) | best one: 17 h -> 1.685 | best second: 13 h -> 1.643
+  summary: none 1.44-2.04 (7 above 1.25) | one added 1.28-1.69 (7) | two added 1.26-1.64 (7)
+  theophylline, one added time: 1 h 2.02, 2 h 2.01, 3 h 2.02, 5 h 2.01, 6 h 2.00, 7 h 1.99, 8 h 2.00, 9 h 2.03, 11 h 2.00, 12 h 1.94, 13 h 1.88, 14 h 1.83, 15 h 1.78, 16 h 1.73, 17 h 1.69, 18 h 1.72, 19 h 1.77, 20 h 1.83, 21 h 1.88, 22 h 1.93, 23 h 1.99, 25 h 2.04, 26 h 2.04, 27 h 2.04, 28 h 2.04, 29 h 2.04, 30 h 2.04, 31 h 2.04, 32 h 2.04, 33 h 2.04, 34 h 2.04, 35 h 2.04
+
+B. Lamotrigine, any shape, highest Cmax / medium lot; one added time with a window of +/- 10 points around the
+   medium lot as read (two-sided | upper only | lower only).
+  direct (mode of the unit response 0.00 h): published limits 2.006 (peak 6.00 h)
+    t_add  2.5 h (medium  12.4 %): two-sided 1.967 | upper only 2.006 | lower only 1.967
+    t_add  3.0 h (medium  13.9 %): two-sided 1.947 | upper only 2.006 | lower only 1.947
+    t_add  3.5 h (medium  14.9 %): two-sided 1.941 | upper only 2.006 | lower only 1.941
+    t_add  4.0 h (medium  15.9 %): two-sided 1.939 | upper only 2.006 | lower only 1.939
+    t_add  4.5 h (medium  16.7 %): two-sided 1.945 | upper only 2.006 | lower only 1.945
+    t_add  5.0 h (medium  17.4 %): two-sided 1.957 | upper only 2.006 | lower only 1.957
+    t_add  5.5 h (medium  18.2 %): two-sided 1.977 | upper only 2.006 | lower only 1.977
+    t_add  6.5 h (medium  21.1 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add  7.0 h (medium  23.3 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add  7.5 h (medium  25.4 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add  8.0 h (medium  27.6 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add  8.5 h (medium  29.8 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add  9.0 h (medium  31.9 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add  9.5 h (medium  35.2 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 10.0 h (medium  38.6 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 10.5 h (medium  41.9 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 11.0 h (medium  45.3 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 11.5 h (medium  48.7 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 12.0 h (medium  52.0 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 12.5 h (medium  54.2 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 13.0 h (medium  56.4 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 13.5 h (medium  58.6 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 14.0 h (medium  60.8 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 14.5 h (medium  63.0 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 15.0 h (medium  65.1 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 15.5 h (medium  67.3 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 16.0 h (medium  69.5 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 16.5 h (medium  71.7 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 17.0 h (medium  73.9 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    t_add 17.5 h (medium  76.1 %): two-sided 2.006 | upper only 2.006 | lower only 2.006
+    best two-sided: 4 h -> 1.939
+  ka 1 (mode of the unit response 2.36 h): published limits 1.449 (peak 8.41 h)
+    t_add  2.5 h (medium  12.4 %): two-sided 1.434 | upper only 1.449 | lower only 1.434
+    t_add  3.0 h (medium  13.9 %): two-sided 1.428 | upper only 1.449 | lower only 1.428
+    t_add  3.5 h (medium  14.9 %): two-sided 1.429 | upper only 1.449 | lower only 1.429
+    t_add  4.0 h (medium  15.9 %): two-sided 1.431 | upper only 1.449 | lower only 1.431
+    t_add  4.5 h (medium  16.7 %): two-sided 1.436 | upper only 1.449 | lower only 1.436
+    t_add  5.0 h (medium  17.4 %): two-sided 1.442 | upper only 1.449 | lower only 1.442
+    t_add  5.5 h (medium  18.2 %): two-sided 1.447 | upper only 1.449 | lower only 1.447
+    t_add  6.5 h (medium  21.1 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add  7.0 h (medium  23.3 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add  7.5 h (medium  25.4 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add  8.0 h (medium  27.6 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add  8.5 h (medium  29.8 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add  9.0 h (medium  31.9 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add  9.5 h (medium  35.2 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 10.0 h (medium  38.6 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 10.5 h (medium  41.9 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 11.0 h (medium  45.3 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 11.5 h (medium  48.7 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 12.0 h (medium  52.0 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 12.5 h (medium  54.2 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 13.0 h (medium  56.4 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 13.5 h (medium  58.6 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 14.0 h (medium  60.8 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 14.5 h (medium  63.0 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 15.0 h (medium  65.1 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 15.5 h (medium  67.3 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 16.0 h (medium  69.5 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 16.5 h (medium  71.7 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 17.0 h (medium  73.9 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    t_add 17.5 h (medium  76.1 %): two-sided 1.449 | upper only 1.449 | lower only 1.449
+    best two-sided: 3 h -> 1.428

@@ -1,0 +1,26 @@
+Weibull-with-lag profiles meeting the specification: Cmax / originator (grid 21 t0 x 45 tau x 35 beta).
+public = public limits; band5 = +/- 5 points around the originator at the 3 specification times.
+bezafibrate ER tab       | edges slow 0.746, fast 0.937 | originator between edges: False | Weibull fit to originator t0 0.00 tau 4.10 beta 1.38 rmse 1.5 %
+                         | public | n   956 | Cmax 0.738 - 1.407 | max at t0 0.00 tau 2.57 beta 3.18 | min at t0 0.00 tau 5.42 beta 0.87
+                         | band5  | n    53 | Cmax 0.890 - 1.081 | max at t0 0.60 tau 3.10 beta 1.38 | min at t0 0.20 tau 4.10 beta 1.10
+diclofenac ER cap        | edges slow 0.621, fast 1.041 | originator between edges: True | Weibull fit to originator t0 0.00 tau 1.76 beta 0.81 rmse 4.7 %
+                         | public | n   534 | Cmax 0.734 - 1.419 | max at t0 0.00 tau 1.21 beta 2.02 | min at t0 0.15 tau 3.07 beta 0.75
+                         | band5  | n    14 | Cmax 0.804 - 0.946 | max at t0 0.15 tau 1.76 beta 0.81 | min at t0 0.00 tau 2.55 beta 0.81
+nifedipine L tab         | edges slow 0.755, fast 1.385 | originator between edges: True | Weibull fit to originator t0 0.00 tau 3.20 beta 0.51 rmse 1.7 %
+                         | public | n   558 | Cmax 0.763 - 1.891 | max at t0 0.00 tau 1.05 beta 2.02 | min at t0 0.00 tau 6.74 beta 0.44
+                         | band5  | n    45 | Cmax 0.868 - 1.142 | max at t0 0.30 tau 1.83 beta 0.41 | min at t0 0.00 tau 4.23 beta 0.47
+propranolol ER cap       | edges slow 0.729, fast 1.245 | originator between edges: True | Weibull fit to originator t0 0.00 tau 7.72 beta 0.94 rmse 1.1 %
+                         | public | n   523 | Cmax 0.797 - 1.697 | max at t0 0.60 tau 4.42 beta 2.02 | min at t0 0.60 tau 11.20 beta 0.87
+                         | band5  | n    44 | Cmax 0.929 - 1.183 | max at t0 0.00 tau 6.41 beta 1.28 | min at t0 0.00 tau 8.47 beta 0.87
+disopyramide ER tab      | edges slow 0.996, fast 1.149 | originator between edges: True | Weibull fit to originator t0 0.00 tau 5.12 beta 0.75 rmse 2.3 %
+                         | public | n   606 | Cmax 0.868 - 1.446 | max at t0 0.00 tau 2.93 beta 1.60 | min at t0 0.00 tau 7.43 beta 0.64
+                         | band5  | n    20 | Cmax 0.996 - 1.136 | max at t0 0.25 tau 3.87 beta 0.87 | min at t0 0.00 tau 5.12 beta 0.75
+diltiazem ER cap         | edges slow 0.564, fast 0.799 | originator between edges: False | Weibull fit to originator t0 0.00 tau 7.72 beta 1.38 rmse 6.1 %
+                         | public | n   232 | Cmax 0.647 - 1.237 | max at t0 0.00 tau 7.03 beta 2.35 | min at t0 0.00 tau 14.80 beta 1.38
+                         | band5  | n    15 | Cmax 0.819 - 0.984 | max at t0 0.00 tau 7.72 beta 1.49 | min at t0 0.00 tau 9.30 beta 1.18
+valproate ER tab A       | edges slow 0.927, fast 1.071 | originator between edges: True | Weibull fit to originator t0 1.50 tau 6.14 beta 1.38 rmse 0.4 %
+                         | public | n  1252 | Cmax 0.810 - 1.365 | max at t0 0.90 tau 5.10 beta 3.43 | min at t0 0.00 tau 7.40 beta 0.87
+                         | band5  | n    78 | Cmax 0.927 - 1.077 | max at t0 0.90 tau 6.74 beta 1.87 | min at t0 0.00 tau 8.12 beta 1.49
+theophylline ER tab (3)  | edges slow 0.963, fast 1.188 | originator between edges: True | Weibull fit to originator t0 0.00 tau 14.80 beta 0.87 rmse 1.5 %
+                         | public | n   779 | Cmax 0.918 - 1.544 | max at t0 0.60 tau 9.30 beta 1.73 | min at t0 0.00 tau 17.83 beta 0.94
+                         | band5  | n    29 | Cmax 0.995 - 1.151 | max at t0 1.20 tau 11.20 beta 0.94 | min at t0 0.00 tau 14.80 beta 0.87

@@ -1,0 +1,8 @@
+bezafibrate ER tab       | P3 0.90011 - 1.14838 | zero-width P2 sup nan
+diclofenac ER cap        | P3 0.92206 - 1.17452 | zero-width P2 sup 0.96683
+nifedipine L tab         | P3 0.86302 - 1.30099 | zero-width P2 sup 1.14474
+propranolol ER cap       | P3 0.80280 - 1.25639 | zero-width P2 sup 1.24528
+disopyramide ER tab      | P3 0.89885 - 1.30258 | zero-width P2 sup 1.07781
+diltiazem ER cap         | P3 0.72437 - 1.08609 | zero-width P2 sup 1.05013
+valproate ER tab A       | P3 0.92205 - 1.09994 | zero-width P2 sup nan
+theophylline ER tab (3)  | P3 0.94379 - 1.25532 | zero-width P2 sup 1.13280

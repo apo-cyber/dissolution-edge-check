@@ -1,0 +1,8 @@
+Steady state: highest admitted Cmax / reference (grid values, lower bounds on the supremum)
+Lamotrigine (published limits; reference = medium lot as read; any shape absorbed directly):
+  single dose                 : any shape 2.002 | Weibull family of the observed lots 0/25/50 % 1.090 / 1.210 / 1.309
+  once daily, steady state    : any shape 1.462 | Weibull family of the observed lots 0/25/50 % 1.045 / 1.100 / 1.146
+Theophylline (originator +/- 5 points at 4, 10, 24 h; any shape):
+  single dose                 : any shape 2.040
+  twice daily, steady state   : any shape 1.319
+  once daily, steady state    : any shape 1.566

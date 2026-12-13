@@ -1,0 +1,31 @@
+L = 2 g_max / Cmax(target): Cmax moves by at most L * eps (relative to the target) when the profile moves by at most eps
+  bezafibrate ER tab       g_max/Cmax(target) 1.506  L 3.01  (5 points -> 0.15)
+  diclofenac ER cap        g_max/Cmax(target) 1.648  L 3.30  (5 points -> 0.16)
+  nifedipine L tab         g_max/Cmax(target) 2.270  L 4.54  (5 points -> 0.23)
+  propranolol ER cap       g_max/Cmax(target) 2.459  L 4.92  (5 points -> 0.25)
+  disopyramide ER tab      g_max/Cmax(target) 1.627  L 3.25  (5 points -> 0.16)
+  diltiazem ER cap         g_max/Cmax(target) 1.670  L 3.34  (5 points -> 0.17)
+  valproate ER tab A       g_max/Cmax(target) 1.616  L 3.23  (5 points -> 0.16)
+  theophylline ER tab (3)  g_max/Cmax(target) 2.540  L 5.08  (5 points -> 0.25)
+
+Marketed products: eps at the sampling times, bound L*eps, and the actual |Cmax - Cmax(closest stretched copy)|
+== disopyramide ER tab: L 3.26
+  No.1: eps  2.9 points at the sampling times ( 8.0 on the interpolated curves), bound 0.093 (0.259), actual |Cmax diff| 0.023, Cmax 0.902
+  No.2: eps  5.1 points at the sampling times (14.6 on the interpolated curves), bound 0.167 (0.474), actual |Cmax diff| 0.020, Cmax 0.914
+  No.3: eps  3.1 points at the sampling times ( 6.2 on the interpolated curves), bound 0.102 (0.200), actual |Cmax diff| 0.016, Cmax 0.958
+  No.4: eps  4.7 points at the sampling times (11.6 on the interpolated curves), bound 0.152 (0.379), actual |Cmax diff| 0.055, Cmax 0.938
+  No.5: eps  2.6 points at the sampling times ( 4.0 on the interpolated curves), bound 0.085 (0.130), actual |Cmax diff| 0.026, Cmax 1.025
+  No.6: eps  3.1 points at the sampling times ( 3.1 on the interpolated curves), bound 0.102 (0.102), actual |Cmax diff| 0.005, Cmax 1.000
+  No.7: eps  4.5 points at the sampling times ( 5.3 on the interpolated curves), bound 0.146 (0.173), actual |Cmax diff| 0.034, Cmax 0.985
+== valproate ER tab A: L 3.23
+  No.1: eps  1.9 points at the sampling times ( 2.7 on the interpolated curves), bound 0.062 (0.086), actual |Cmax diff| 0.036, Cmax 0.988
+  No.2: eps  4.0 points at the sampling times ( 4.3 on the interpolated curves), bound 0.128 (0.138), actual |Cmax diff| 0.056, Cmax 1.018
+  No.3: eps  9.4 points at the sampling times (10.6 on the interpolated curves), bound 0.304 (0.341), actual |Cmax diff| 0.160, Cmax 0.874
+== diltiazem ER cap: L 3.34
+  No.1: eps  3.3 points at the sampling times ( 7.9 on the interpolated curves), bound 0.110 (0.263), actual |Cmax diff| 0.030, Cmax 0.867
+  No.2: eps 10.3 points at the sampling times (10.4 on the interpolated curves), bound 0.344 (0.346), actual |Cmax diff| 0.200, Cmax 0.798
+  No.3: eps  3.7 points at the sampling times ( 6.6 on the interpolated curves), bound 0.124 (0.220), actual |Cmax diff| 0.034, Cmax 0.881
+  No.4: eps  7.1 points at the sampling times ( 7.1 on the interpolated curves), bound 0.237 (0.237), actual |Cmax diff| 0.132, Cmax 1.103
+
+largest ratio |Cmax diff| / (L * eps at the sampling times) over the 14 products: 0.581
+largest ratio sup_t|C_F - C_G| / (2 g_max sup|F - G|) over the 14 products: 0.633 (must be <= 1)

@@ -1,0 +1,58 @@
+Cmax relative to the originator's curve over in-spec profiles of a shape class (grid 241, t-grid 120; coarser than
+the main runs, so the 'any' row is a check against logic_zero_width_cap.txt / public_specs_ref.txt).
+bezafibrate ER tab       | reference in class: concave False, unimodal rate False
+                         | zero width, 3 times  | any      | 0.75 - 1.35
+                         | zero width, 3 times  | concave  | nan - nan
+                         | zero width, 3 times  | unimodal | 0.87 - 1.19
+                         | public limits        | any      | 0.58 - 1.49
+                         | public limits        | concave  | 0.63 - 1.31
+                         | public limits        | unimodal | 0.63 - 1.47
+diclofenac ER cap        | reference in class: concave False, unimodal rate False
+                         | zero width, 3 times  | any      | 0.61 - 1.43
+                         | zero width, 3 times  | concave  | 0.70 - 0.95
+                         | zero width, 3 times  | unimodal | 0.70 - 0.97
+                         | public limits        | any      | 0.50 - 1.62
+                         | public limits        | concave  | 0.55 - 1.46
+                         | public limits        | unimodal | 0.55 - 1.59
+nifedipine L tab         | reference in class: concave False, unimodal rate False
+                         | zero width, 3 times  | any      | 0.86 - 1.84
+                         | zero width, 3 times  | concave  | 0.92 - 1.13
+                         | zero width, 3 times  | unimodal | 0.92 - 1.13
+                         | public limits        | any      | 0.68 - 2.21
+                         | public limits        | concave  | 0.71 - 1.98
+                         | public limits        | unimodal | 0.71 - 2.15
+propranolol ER cap       | reference in class: concave False, unimodal rate True
+                         | zero width, 3 times  | any      | 0.80 - 2.14
+                         | zero width, 3 times  | concave  | 0.93 - 1.23
+                         | zero width, 3 times  | unimodal | 0.93 - 1.28
+                         | public limits        | any      | 0.56 - 2.35
+                         | public limits        | concave  | 0.59 - 1.67
+                         | public limits        | unimodal | 0.59 - 2.26
+disopyramide ER tab      | reference in class: concave False, unimodal rate False
+                         | zero width, 3 times  | any      | 0.87 - 1.35
+                         | zero width, 3 times  | concave  | 0.99 - 1.08
+                         | zero width, 3 times  | unimodal | 0.99 - 1.09
+                         | public limits        | any      | 0.80 - 1.61
+                         | public limits        | concave  | 0.87 - 1.53
+                         | public limits        | unimodal | 0.87 - 1.59
+diltiazem ER cap         | reference in class: concave False, unimodal rate False
+                         | zero width, 3 times  | any      | 0.59 - 1.59
+                         | zero width, 3 times  | concave  | 0.70 - 1.05
+                         | zero width, 3 times  | unimodal | 0.68 - 1.06
+                         | public limits        | any      | 0.45 - 1.64
+                         | public limits        | concave  | 0.48 - 1.18
+                         | public limits        | unimodal | 0.48 - 1.62
+valproate ER tab A       | reference in class: concave False, unimodal rate True
+                         | zero width, 3 times  | any      | 0.91 - 1.37
+                         | zero width, 3 times  | concave  | nan - nan
+                         | zero width, 3 times  | unimodal | 0.96 - 1.14
+                         | public limits        | any      | 0.76 - 1.59
+                         | public limits        | concave  | 0.79 - 1.24
+                         | public limits        | unimodal | 0.79 - 1.56
+theophylline ER tab (3)  | reference in class: concave False, unimodal rate True
+                         | zero width, 3 times  | any      | 0.89 - 1.87
+                         | zero width, 3 times  | concave  | 0.94 - 1.13
+                         | zero width, 3 times  | unimodal | 0.94 - 1.17
+                         | public limits        | any      | 0.80 - 2.42
+                         | public limits        | concave  | 0.80 - 1.71
+                         | public limits        | unimodal | 0.80 - 2.29

@@ -1,0 +1,89 @@
+Cmax / originator over in-spec profiles by shape premise. Grid: 301 release times, 200 t (refined), 40 modes.
+bezafibrate ER tab       | originator in class: unimodal False, concave False
+                         | public limits          | any       | 0.582 - 1.491
+                         | public limits          | unimodal  | 0.631 - 1.478
+                         | public limits          | concave   | 0.631 - 1.312
+                         | public limits          | timescale | 0.900 - 1.148   (theta 0.666-1.253)
+                         | zero width, 3 times    | any       | 0.746 - 1.356
+                         | zero width, 3 times    | unimodal  | 0.865 - 1.192
+                         | zero width, 3 times    | concave   | nan - nan
+                         | zero width, all 10 times | any       | 0.903 - 1.106
+                         | zero width, all 10 times | unimodal  | nan - nan
+                         | zero width, all 10 times | concave   | nan - nan
+diclofenac ER cap        | originator in class: unimodal False, concave False
+                         | public limits          | any       | 0.496 - 1.618
+                         | public limits          | unimodal  | 0.554 - 1.593
+                         | public limits          | concave   | 0.554 - 1.465
+                         | public limits          | timescale | 0.922 - 1.175   (theta 0.648-1.213)
+                         | zero width, 3 times    | any       | 0.610 - 1.436
+                         | zero width, 3 times    | unimodal  | 0.697 - 0.995
+                         | zero width, 3 times    | concave   | 0.697 - 0.962
+                         | zero width, all 9 times | any       | 0.894 - 1.162
+                         | zero width, all 9 times | unimodal  | nan - nan
+                         | zero width, all 9 times | concave   | nan - nan
+nifedipine L tab         | originator in class: unimodal False, concave False
+                         | public limits          | any       | 0.667 - 2.218
+                         | public limits          | unimodal  | 0.711 - 2.173
+                         | public limits          | concave   | 0.711 - 1.977
+                         | public limits          | timescale | 0.863 - 1.301   (theta 0.358-1.588)
+                         | zero width, 3 times    | any       | 0.858 - 1.854
+                         | zero width, 3 times    | unimodal  | 0.919 - 1.182
+                         | zero width, 3 times    | concave   | 0.919 - 1.135
+                         | zero width, all 12 times | any       | 0.918 - 1.100
+                         | zero width, all 12 times | unimodal  | nan - nan
+                         | zero width, all 12 times | concave   | nan - nan
+propranolol ER cap       | originator in class: unimodal True, concave False
+                         | public limits          | any       | 0.550 - 2.353
+                         | public limits          | unimodal  | 0.592 - 2.263
+                         | public limits          | concave   | 0.592 - 1.673
+                         | public limits          | timescale | 0.803 - 1.256   (theta 0.632-1.501)
+                         | zero width, 3 times    | any       | 0.795 - 2.150
+                         | zero width, 3 times    | unimodal  | 0.934 - 1.298
+                         | zero width, 3 times    | concave   | 0.934 - 1.250
+                         | zero width, all 13 times | any       | 0.916 - 1.203
+                         | zero width, all 13 times | unimodal  | 0.998 - 1.013
+                         | zero width, all 13 times | concave   | nan - nan
+disopyramide ER tab      | originator in class: unimodal False, concave False
+                         | public limits          | any       | 0.800 - 1.607
+                         | public limits          | unimodal  | 0.867 - 1.589
+                         | public limits          | concave   | 0.867 - 1.529
+                         | public limits          | timescale | 0.899 - 1.303   (theta 0.530-1.495)
+                         | zero width, 3 times    | any       | 0.870 - 1.349
+                         | zero width, 3 times    | unimodal  | 0.986 - 1.094
+                         | zero width, 3 times    | concave   | 0.986 - 1.078
+                         | zero width, all 11 times | any       | 0.925 - 1.171
+                         | zero width, all 11 times | unimodal  | 0.998 - 1.001
+                         | zero width, all 11 times | concave   | 0.998 - 1.000
+diltiazem ER cap         | originator in class: unimodal False, concave False
+                         | public limits          | any       | 0.449 - 1.644
+                         | public limits          | unimodal  | 0.479 - 1.617
+                         | public limits          | concave   | 0.479 - 1.187
+                         | public limits          | timescale | 0.724 - 1.086   (theta 0.851-1.694)
+                         | zero width, 3 times    | any       | 0.587 - 1.588
+                         | zero width, 3 times    | unimodal  | 0.681 - 1.075
+                         | zero width, 3 times    | concave   | 0.702 - 1.062
+                         | zero width, all 13 times | any       | 0.889 - 1.166
+                         | zero width, all 13 times | unimodal  | nan - nan
+                         | zero width, all 13 times | concave   | nan - nan
+valproate ER tab A       | originator in class: unimodal True, concave False
+                         | public limits          | any       | 0.750 - 1.586
+                         | public limits          | unimodal  | 0.792 - 1.559
+                         | public limits          | concave   | 0.792 - 1.241
+                         | public limits          | timescale | 0.922 - 1.100   (theta 0.755-1.238)
+                         | zero width, 3 times    | any       | 0.898 - 1.367
+                         | zero width, 3 times    | unimodal  | 0.963 - 1.144
+                         | zero width, 3 times    | concave   | nan - nan
+                         | zero width, all 12 times | any       | 0.947 - 1.214
+                         | zero width, all 12 times | unimodal  | 0.997 - 1.030
+                         | zero width, all 12 times | concave   | nan - nan
+theophylline ER tab (3)  | originator in class: unimodal True, concave True
+                         | public limits          | any       | 0.798 - 2.416
+                         | public limits          | unimodal  | 0.805 - 2.297
+                         | public limits          | concave   | 0.805 - 1.703
+                         | public limits          | timescale | 0.944 - 1.255   (theta 0.635-1.320)
+                         | zero width, 3 times    | any       | 0.882 - 1.870
+                         | zero width, 3 times    | unimodal  | 0.938 - 1.178
+                         | zero width, 3 times    | concave   | 0.941 - 1.133
+                         | zero width, all 13 times | any       | 0.944 - 1.624
+                         | zero width, all 13 times | unimodal  | nan - nan
+                         | zero width, all 13 times | concave   | nan - nan

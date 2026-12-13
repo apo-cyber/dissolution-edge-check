@@ -1,0 +1,9 @@
+Two added time points chosen together (0.5 h grid, +/- 5 around the originator), any shape, highest Cmax / originator
+  bezafibrate ER tab       | best pair 5 h and 6.5 h -> 1.241
+  diclofenac ER cap        | best pair 2.5 h and 3 h -> 1.296
+  nifedipine L tab         | best pair 2 h and 4 h -> 1.386
+  disopyramide ER tab      | best pair 7.5 h and 11 h -> 1.273
+  diltiazem ER cap         | best pair 10 h and 12.5 h -> 1.353
+  valproate ER tab A       | best pair 7.5 h and 10 h -> 1.278
+  theophylline ER tab (3)  | best pair 14.5 h and 19 h -> 1.568
+  summary: 1.24-1.57 (6 above 1.25)  [1.2406, 1.5677]

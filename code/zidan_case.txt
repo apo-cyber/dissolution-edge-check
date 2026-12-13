@@ -1,0 +1,16 @@
+two-compartment: alpha 0.3498 /h, beta 0.02108 /h (t1/2 32.9 h); IVIVC Fa reaches 1 at x = 0.767
+1. Check of the stand-in against Table 7 (Cmax relative to medium):
+   fast: here 1.081 | Zidan predicted 1.151 | observed 1.235
+   slow: here 0.913 | Zidan predicted 0.959 | observed 0.926
+2. Profiles against the specification (2 h <= 10, 6 h <= 45, 18 h >= 80):
+   medium (Fig 2A / Fig 7 orange)   [10.8, 19.0, 78.3] in spec: False | Cmax / medium 1.000
+   Fig 7 green, 'PCQS-edge'         [21.0, 37.0, 98.4] in spec: False | Cmax / medium 1.096
+   fast (Fig 2A)                    [14.1, 31.7, 88.5] in spec: False | Cmax / medium 1.081
+   slow (Fig 2A)                    [5.5, 12.9, 55.5] in spec: False | Cmax / medium 0.913
+3. Zidan's two tested inputs: ratio edge / centre 1.096
+4. PL edges: slow 1.092, fast 1.082, R 1.009
+5. Stretched medium curve: no theta meets all three limits (the medium curve itself does not)
+6. Any shape (LP in Fa): sup Cmax / medium 2.005 = absorption of the whole dose at once (masses 1.00 at 6.05 h); IV-bolus bound u(0)/medium 2.005
+   limits in Fa: Fa(2) <= 0.218, Fa(6) <= 0.772, Fa(18) = 1
+7. Weibull with lag, beta <= 6: max Cmax / medium 1.959 (t0 10.02 h, tau 0.54 h, beta 6.00; F at 2, 6, 18 h = [0.0, 0.0, 100.0])
+7. Weibull with lag, beta <= 1: max Cmax / medium 1.827 (t0 8.08 h, tau 0.54 h, beta 1.00; F at 2, 6, 18 h = [0.0, 0.0, 100.0])

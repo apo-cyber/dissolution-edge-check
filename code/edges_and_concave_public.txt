@@ -1,0 +1,33 @@
+PL edges by width, and concave (no burst) under the public limits. Cmax / originator.
+bezafibrate ER tab
+  public | PL edges slow 0.7459 fast 0.9370 ratio 1.2563 | concave, no burst, sup 1.3165
+  +/-10  | PL edges slow 0.8342 fast 0.9293 ratio 1.1140
+  +/-5   | PL edges slow 0.8605 fast 0.9169 ratio 1.0655
+diclofenac ER cap
+  public | PL edges slow 0.6209 fast 1.0412 ratio 1.6770 | concave, no burst, sup 1.4727
+  +/-10  | PL edges slow 0.5878 fast 0.8660 ratio 1.4732
+  +/-5   | PL edges slow 0.6517 fast 0.7924 ratio 1.2159
+nifedipine L tab
+  public | PL edges slow 0.7546 fast 1.3852 ratio 1.8358 | concave, no burst, sup 1.9994
+  +/-10  | PL edges slow 0.7448 fast 1.1648 ratio 1.5639
+  +/-5   | PL edges slow 0.8485 fast 1.0586 ratio 1.2477
+propranolol ER cap
+  public | PL edges slow 0.7291 fast 1.2445 ratio 1.7071 | concave, no burst, sup 1.6895
+  +/-10  | PL edges slow 0.7981 fast 1.1427 ratio 1.4318
+  +/-5   | PL edges slow 0.8820 fast 1.0546 ratio 1.1957
+disopyramide ER tab
+  public | PL edges slow 0.9962 fast 1.1495 ratio 1.1539 | concave, no burst, sup 1.5315
+  +/-10  | PL edges slow 0.9687 fast 1.0931 ratio 1.1285
+  +/-5   | PL edges slow 0.9589 fast 1.0457 ratio 1.0905
+diltiazem ER cap
+  public | PL edges slow 0.5641 fast 0.7989 ratio 1.4163 | concave, no burst, sup 1.1988
+  +/-10  | PL edges slow 0.6003 fast 0.8162 ratio 1.3595
+  +/-5   | PL edges slow 0.6502 fast 0.7576 ratio 1.1652
+valproate ER tab A
+  public | PL edges slow 0.9272 fast 1.0710 ratio 1.1551 | concave, no burst, sup 1.2443
+  +/-10  | PL edges slow 0.9216 fast 1.0843 ratio 1.1765
+  +/-5   | PL edges slow 0.9599 fast 1.0423 ratio 1.0859
+theophylline ER tab (3)
+  public | PL edges slow 0.9634 fast 1.1884 ratio 1.2334 | concave, no burst, sup 1.7112
+  +/-10  | PL edges slow 0.9111 fast 1.1325 ratio 1.2430
+  +/-5   | PL edges slow 0.9161 fast 1.0521 ratio 1.1485

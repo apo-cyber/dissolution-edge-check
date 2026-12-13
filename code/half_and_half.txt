@@ -1,0 +1,2 @@
+tau = 1 h: Cmax(half at 0, half at tau) / Cmax(whole at tau) = 0.9458
+tau = 4 h: Cmax(half at 0, half at tau) / Cmax(whole at tau) = 0.7441

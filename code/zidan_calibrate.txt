@@ -1,0 +1,20 @@
+1. Scan of the absorption rate (none = absorbed fraction enters the circulation directly)
+   ka (/h) | medium Cmax (ng/mL) | medium tmax (h) | fast / medium | slow / medium
+       none |     3711 | 12.74 | 1.081 | 0.913
+       5.00 |     3708 | 13.01 | 1.081 | 0.914
+       3.00 |     3706 | 13.33 | 1.080 | 0.914
+       2.00 |     3703 | 13.77 | 1.079 | 0.914
+       1.50 |     3697 | 14.14 | 1.077 | 0.915
+       1.00 |     3683 | 14.85 | 1.072 | 0.917
+       0.75 |     3664 | 15.48 | 1.067 | 0.920
+       0.50 |     3617 | 16.59 | 1.057 | 0.927
+       0.35 |     3543 | 17.69 | 1.045 | 0.936
+       0.25 |     3421 | 18.47 | 1.032 | 0.949
+   targets: their model 3,120 ng/mL, fast 1.15, slow 0.96; observed 2,940 ng/mL, fast 1.23, slow 0.93
+
+2. ka reproducing the medium-lot Cmax: their model 0.150 /h, observed 0.117 /h
+
+3. Results at the calibrated ka (Cmax relative to the medium lot)
+  none         ka   none /h | medium 3711 ng/mL, tmax 12.74 h | fast 1.081, slow 0.913 | any shape 2.004 | Weibull family 0/25/50 % 1.090 / 1.210 / 1.310 | stretched edges 0.999, 1.051
+  their model  ka  0.150 /h | medium 3120 ng/mL, tmax 21.09 h | fast 1.016, slow 0.971 | any shape 1.046 | Weibull family 0/25/50 % 1.024 / 1.035 / 1.039 | stretched edges 1.000, 1.013
+  observed     ka  0.117 /h | medium 2940 ng/mL, tmax 23.25 h | fast 1.012, slow 0.979 | any shape 1.031 | Weibull family 0/25/50 % 1.017 / 1.024 / 1.027 | stretched edges 1.000, 1.009

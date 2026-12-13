@@ -1,0 +1,9 @@
+product                  | Cmax slow, fast edge | min over segment (lam) | max over segment
+bezafibrate ER tab       | 0.3110, 0.3907      | 0.3110 (lam 0.00) ratio 1.0000 | 1.0000
+diclofenac ER cap        | 0.2115, 0.3547      | 0.2115 (lam 0.00) ratio 1.0000 | 1.0000
+nifedipine L tab         | 0.2638, 0.4843      | 0.2638 (lam 0.00) ratio 1.0000 | 1.0000
+propranolol ER cap       | 0.2271, 0.3877      | 0.2271 (lam 0.00) ratio 1.0000 | 1.0000
+disopyramide ER tab      | 0.4218, 0.4868      | 0.3946 (lam 0.26) ratio 0.9355 | 1.0000
+diltiazem ER cap         | 0.2128, 0.3013      | 0.2049 (lam 0.21) ratio 0.9631 | 1.0000
+valproate ER tab A       | 0.5366, 0.6199      | 0.5262 (lam 0.09) ratio 0.9805 | 1.0000
+theophylline ER tab (3)  | 0.3419, 0.4217      | 0.3252 (lam 0.10) ratio 0.9512 | 1.0000

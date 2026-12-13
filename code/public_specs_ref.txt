@@ -1,0 +1,10 @@
+Cmax relative to the REFERENCE product's curve (Orange Book figure) = 1. BE limits for Cmax 0.80-1.25.
+product                  | ref curve                    | mid-spec | edges slow, fast | in-spec min - sup | with rate cap | min if complete at last time
+bezafibrate ER tab       | bezafibrate_sr_200mg         | 0.80     | 0.75, 0.94       | 0.58 - 1.49       | 0.60 - 1.46   | 0.76   [IR tmax assumed]
+diclofenac ER cap        | diclofenac_sr_cap_37_5mg     | 0.82     | 0.62, 1.04       | 0.50 - 1.62       | 0.51 - 1.61   | 0.60   [IR tmax assumed (label 2.72 h fed exceeds the Bateman limit)]
+nifedipine L tab         | nifedipine_l_20mg            | 1.07     | 0.75, 1.39       | 0.67 - 2.22       | 0.68 - 2.19   | 0.67   
+propranolol ER cap       | propranolol_sr_cap_60mg      | 0.98     | 0.73, 1.24       | 0.55 - 2.35       | 0.57 - 2.21   | 0.59   [AUC not constant (first pass)]
+disopyramide ER tab      | disopyramide_sr_150mg        | 0.99     | 1.00, 1.15       | 0.80 - 1.61       | 0.81 - 1.60   | 1.00   
+diltiazem ER cap         | diltiazem_sr_cap_100mg       | 0.61     | 0.56, 0.80       | 0.45 - 1.64       | 0.46 - 1.58   | 0.53   [IR tmax 3-5 h, 3 h used]
+valproate ER tab A       | valproate_sr_a_200mg         | 0.98     | 0.93, 1.07       | 0.75 - 1.59       | 0.78 - 1.45   | 0.96   [nonlinear at high conc.]
+theophylline ER tab (3)  | theophylline_sr3_unicon_200  | 0.99     | 0.96, 1.19       | 0.80 - 2.42       | 0.81 - 2.26   | 1.04   [IR tmax assumed]
