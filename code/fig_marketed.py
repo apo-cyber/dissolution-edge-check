@@ -1,4 +1,4 @@
-"""Fig. 1 of the paper (DT version): the 14 marketed products of three specifications (nihs_case.py).
+"""Fig. 1 of the paper (DT version): the marketed products of two specifications (nihs_case.py; 10 products from version 1.0.1).
 Top: predicted Cmax relative to the target (Orange Book curve) by product, with the range between the stretched-target
 edges of the public limits (gray); filled markers: within 6 points of a stretched copy of the target at every sampling
 time, open: not; crosses with bars: Cmax of the closest stretched copy +/- L*eps (Proposition 2).
@@ -17,10 +17,10 @@ import nihs_case
 
 with contextlib.redirect_stdout(io.StringIO()):
     rows = nihs_case.run()
-short = {"disopyramide ER tab": "disopyramide", "valproate ER tab A": "valproate", "diltiazem ER cap": "diltiazem"}
+short = {"disopyramide ER tab": "disopyramide", "valproate ER tab A": "valproate"}   # diltiazem products left out (1.0.1)
 fig, ax = plt.subplots(2, 1, figsize=(5, 6.6)) if DT else plt.subplots(1, 2, figsize=(11, 4.2))
 x = 0; ticks, labs = [], []
-mk = {"disopyramide ER tab": "o", "valproate ER tab A": "s", "diltiazem ER cap": "^"}
+mk = {"disopyramide ER tab": "o", "valproate ER tab A": "s"}
 for name in short:
     rs = [r for r in rows if r[0] == name]
     lo, hi = rs[0][11][0], rs[0][11][1]

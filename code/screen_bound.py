@@ -4,7 +4,7 @@ Proposition 2 of the paper. With F and G distribution functions of the release t
 F(S_MAX) = G(S_MAX) = 1) and the Bateman function g (continuous, g(0) = 0, one maximum g_max at u0, g -> 0),
   C_F(t) - C_G(t) = int (F - G)(s) g'(t - s) ds,  so  |Cmax(F) - Cmax(G)| <= sup|F - G| * TV(g) = 2 g_max sup|F - G|.
 Relative to the target's Cmax the factor is L = 2 g_max / Cmax(target). This script prints L for the seven products
-(and propranolol) and, for the 14 marketed products of nihs_case.py, the bound L * eps with eps the largest distance
+(and propranolol) and, for the 10 marketed products of nihs_case.py, the bound L * eps with eps the largest distance
 from the closest stretched copy of the target at the sampling times (as in nihs_case.py), next to the actual difference.
 It also checks the identity numerically for each marketed product. Output: screen_bound.txt.
 """
@@ -16,7 +16,7 @@ from public_specs_ref import ref_cdf, REF
 from reference_curves import REFERENCE_CURVES as R
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-H = [("diso", "disopyramide ER tab", 60.0), ("valp", "valproate ER tab A", 60.0), ("dilt", "diltiazem ER cap", 1.0)]
+H = [("diso", "disopyramide ER tab", 60.0), ("valp", "valproate ER tab A", 60.0)]   # diltiazem products left out (2026-12-13)
 
 
 def setup(name):

@@ -1,5 +1,5 @@
 """Numbers of the AAPS J version that are derived from other outputs or from the marketed-product curves
-(audit r29 S6): the median ratio for the eleven close products, the measured originators' distance from their own
+(audit r29 S6): the median ratio for the close products, the measured originators' distance from their own
 Orange Book curve (theta = 1, at the sampling times up to S_MAX), and the share of the excess over the target that
 the best added time point removes (any shape, +/-5 points). Reads nihs_table.txt and add_timepoint.txt and
 data/nihs/*.json. Output: derived_numbers.txt."""
@@ -10,10 +10,10 @@ from public_specs import P
 rows = [l.split() for l in open("nihs_table.txt") if re.match(r"^(Disopyramide|Valproate|Diltiazem)\s+\d", l)]
 close = [(r[0], r[1], abs(float(r[7])) / float(r[8])) for r in rows if float(r[4]) < 6]
 close_c = [abs(float(r[7])) / float(r[9]) for r in rows if float(r[4]) < 6]
-print(f"ratio |diff| / (L * eps at the sampling times), S_MAX 1.5 x: eleven close products (eps < 6 points): n = {len(close)}, "
-      f"median {st.median(x[2] for x in close):.3f}, largest {max(x[2] for x in close):.3f}; all 14: median "
+print(f"ratio |diff| / (L * eps at the sampling times), S_MAX 1.5 x: close products (eps < 6 points): n = {len(close)}, "
+      f"median {st.median(x[2] for x in close):.3f}, largest {max(x[2] for x in close):.3f}; all {len(rows)}: median "
       f"{st.median(abs(float(r[7])) / float(r[8]) for r in rows):.3f}")
-print(f"ratio |diff| / (L * eps over the whole curves), eleven close products: median {st.median(close_c):.3f}, largest {max(close_c):.3f}")
+print(f"ratio |diff| / (L * eps over the whole curves), close products: median {st.median(close_c):.3f}, largest {max(close_c):.3f}")
 
 print("measured originator (product 1) against its own Orange Book curve (theta = 1), at the review's sampling times up to S_MAX:")
 for key, name, tdiv in H:

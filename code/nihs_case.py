@@ -1,13 +1,13 @@
-"""Marketed products of three of the seven specifications: where their predicted Cmax lies, and whether they belong to
+"""Marketed products of two of the seven specifications: where their predicted Cmax lies, and whether they belong to
 the stretched-target family (step 2 of Box 1 checked against data).
 
 Data: dissolution curves in water of all products tested by the NIHS generic-drug quality review (formulation test
-working group), disopyramide ER tablets 150 mg (7 products), sodium valproate ER tablets A 200 mg (3) and diltiazem
-hydrochloride ER capsules 100 mg (4), each with the Orange Book curve of the originator drawn in the same figure.
+working group), disopyramide ER tablets 150 mg (7 products) and sodium valproate ER tablets A 200 mg (3), each with
+the Orange Book curve of the originator drawn in the same figure. (The diltiazem ER capsule products of the 9th-meeting
+review were analysed in earlier versions and are left out from version 1.0.1 on.)
 Values were taken from the vector paths of the figures (data/nihs/*.json, made by data/nihs/extract.py from
-https://www.pmda.go.jp/files/000146133.pdf, Figs. for the 7th-meeting products, and
-https://www.pmda.go.jp/files/000145528.pdf, Fig. 24). In each figure product No.1 is the originator.
-Target: the Orange Book curve of the same figure (for diltiazem and valproate it is the curve of Table III). PK and S_MAX: as for the
+https://www.pmda.go.jp/files/000146133.pdf, Figs. 46 and 70). In each figure product No.1 is the originator.
+Target: the Orange Book curve of the same figure (for valproate it is the curve of Table III). PK and S_MAX: as for the
 seven specifications (public_specs.py). Output: nihs_case.txt.
 """
 import json, os, numpy as np
@@ -19,7 +19,7 @@ from reference_curves import REFERENCE_CURVES as R
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SMAX_FACTOR = float(os.environ.get("PAPERF_SMAX_FACTOR", "1.5"))   # completion time S_MAX as a multiple of the last specification time (sensitivity: 1.25, 2)
-H = [("diso", "disopyramide ER tab", 60.0), ("valp", "valproate ER tab A", 60.0), ("dilt", "diltiazem ER cap", 1.0)]
+H = [("diso", "disopyramide ER tab", 60.0), ("valp", "valproate ER tab A", 60.0)]   # diltiazem products left out (2026-12-13)
 
 def run(smax_factor=None):
     SF = SMAX_FACTOR if smax_factor is None else smax_factor
@@ -86,7 +86,7 @@ def run(smax_factor=None):
     rr = np.array([x[2] for x in rows]); res_ = np.array([x[3] for x in rows])
     fit = [x for x in rows if x[3] <= 0.06]; nofit = [x for x in rows if x[3] > 0.06]
     print(f"\nSUMMARY {len(rows)} products: all in the public limits: {all(x[4] for x in rows)}; Cmax/target {rr.min():.3f}-{rr.max():.3f}")
-    print(f"  in +/-10: {sum(x[5] for x in rows)}, in +/-5: {sum(x[6] for x in rows)} (originators in +/-5: {sum(x[6] for x in rows if x[1] == 'No.1')} of 3)")
+    print(f"  in +/-10: {sum(x[5] for x in rows)}, in +/-5: {sum(x[6] for x in rows)} (originators in +/-5: {sum(x[6] for x in rows if x[1] == 'No.1')} of {len(H)})")
     print(f"  max residual of the best stretched copy: originators {', '.join(f'{100 * x[3]:.1f}' for x in rows if x[1] == 'No.1')} points; "
           f"{len(fit)} products at most 6 points ({100 * min(x[3] for x in fit):.1f}-{100 * max(x[3] for x in fit):.1f}), "
           f"Cmax minus that of the stretched copy {min(x[7] for x in fit):+.3f} to {max(x[7] for x in fit):+.3f}")

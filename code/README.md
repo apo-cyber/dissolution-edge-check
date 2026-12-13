@@ -53,12 +53,13 @@ Table numbers are those of the AAPS J version (Table IV: ranges over the seven p
 | `screen_bound.txt` | `screen_bound.py` | the shape check (Proposition 2): L = 2 g(u0)/Cmax of the target for the eight products (Table I) and, for the 14 marketed products, the distance eps, the bound L*eps and the actual difference from the closest stretched copy; numerical check of the bound |
 | `half_and_half.txt` | `half_and_half.py` | half the dose at 0 and half at tau against the whole dose at tau (Methods) |
 | `<product>.png` (not distributed) | `curve_overlays.py` (needs the NIHS PDF images) | overlays of the curves used on the source figures, for the author's check |
-| `nihs_table.txt` | `nihs_table.py` (a few minutes) | Table VI: the 14 marketed products with theta, eps at the sampling times and over the whole curves, the bound L*eps, and the difference from the copy with S_max at 1.25, 1.5 and 2 times; positions against the stretched-target edges |
-| `derived_numbers.txt` | `derived_numbers.py` | numbers derived from other outputs: median ratio for the eleven close products (0.27), the originators' distance from their own Orange Book curve (8.6, 4.3, 15.9 points), the share of the excess removed by the best added time point (30 to 46 %) (The shape check on marketed products; Using the results) |
+| `nihs_table.txt` | `nihs_table.py` (a few minutes) | Table VI: the 10 marketed products with theta, eps at the sampling times and over the whole curves, the bound L*eps, and the difference from the copy with S_max at 1.25, 1.5 and 2 times; positions against the stretched-target edges |
+| `nihs_case_smax125.txt`, `nihs_case_smax2.txt` | `PAPERF_SMAX_FACTOR=1.25 python3 nihs_case.py`, `PAPERF_SMAX_FACTOR=2 python3 nihs_case.py` | the marketed products with S_max at 1.25 and 2 times the last specification time (The shape check on marketed products) |
+| `derived_numbers.txt` | `derived_numbers.py` | numbers derived from other outputs: median ratio for the nine close products (0.25), the originators' distance from their own Orange Book curve (8.6, 4.3 points), the share of the excess removed by the best added time point (30 to 46 %) (The shape check on marketed products; Using the results) |
 | `../figures/aapsj/Fig1.png` | `PAPERF_FIG_STYLE=aapsj python3 fig_concept.py` | Fig. 1: the shape check for one product, and half and half against the whole dose |
 | `../figures/aapsj/Fig2.png` | `PAPERF_FIG_STYLE=aapsj python3 fig2_premises.py` | Fig. 2: the worked example (theophylline, ±5 points), worst lot under each premise (the Weibull optimum is refined from the rounded parameters of `band_grades.txt`) |
 | `../figures/aapsj/Fig3.png`, `fig3_zero_width.txt` | `PAPERF_FIG_STYLE=aapsj python3 fig3_zero_width.py` | Fig. 3: zero width at the specification and at all sampling times |
-| `../figures/aapsj/Fig4.png` | `PAPERF_FIG_STYLE=aapsj python3 fig_marketed.py` (a few minutes) | Fig. 4: the 14 marketed products |
+| `../figures/aapsj/Fig4.png` | `PAPERF_FIG_STYLE=aapsj python3 fig_marketed.py` (a few minutes) | Fig. 4: the 10 marketed products |
 | `../figures/aapsj/GraphicalAbstract.png` | `graphical_abstract_aapsj.py` | graphical abstract (schematic, no results) |
 | `../docs/submission/figures-aapsj/*.tif` | `export_figures_aapsj.py` | the figures as TIFF for upload |
 

@@ -1,6 +1,7 @@
 
 == disopyramide ER tab: t1/2 6.05 h, IR tmax 3.25 h, S_MAX 20 h, public limits 1 h 15-45 %, 3 h 35-65 %, 10 h 70-100 %
    target (Orange Book curve) at the specification times: [26.2 47.6 85. ] %
+   Table III curve against this Orange Book curve: largest difference 0.31 points at the Table III times up to 12 h
    public: stretched theta 0.531-1.505, edges 1.282 (fast), 0.835 (slow), family 0.835-1.282 | any shape 0.692-1.608
    +/-10 : stretched theta 0.668-1.287, edges 1.189 (fast), 0.896 (slow), family 0.896-1.189 | any shape 0.748-1.524
    +/-5  : stretched theta 0.842-1.125, edges 1.084 (fast), 0.950 (slow), family 0.950-1.084 | any shape 0.804-1.437
@@ -14,6 +15,7 @@
 
 == valproate ER tab A: t1/2 9.54 h, IR tmax 0.92 h, S_MAX 24 h, public limits 4 h 15-45 %, 6 h 35-65 %, 12 h 75-100 %
    target (Orange Book curve) at the specification times: [24.9 47.  87.6] %
+   Table III curve against this Orange Book curve: largest difference 0.05 points at the Table III times up to 24 h
    public: stretched theta 0.755-1.239, edges 1.100 (fast), 0.922 (slow), family 0.922-1.100 | any shape 0.688-1.588
    +/-10 : stretched theta 0.847-1.196, edges 1.061 (fast), 0.934 (slow), family 0.934-1.061 | any shape 0.741-1.548
    +/-5  : stretched theta 0.918-1.089, edges 1.032 (fast), 0.967 (slow), family 0.967-1.032 | any shape 0.818-1.458
@@ -21,20 +23,8 @@
    No.2               Cmax/target 1.018 | at spec times [19.3 37.5 86.4] | public in, +/-10 in, +/-5 OUT | best stretched copy theta 1.101, max residual  4.0 points, its Cmax 0.962 (actual - stretched +0.056) | between the stretched edges
    No.3               Cmax/target 0.874 | at spec times [35.3 50.1 80.8] | public in, +/-10 OUT, +/-5 OUT | best stretched copy theta 0.914, max residual  9.4 points, its Cmax 1.034 (actual - stretched -0.160) | BELOW the slow stretched edge
 
-== diltiazem ER cap: t1/2 4.5 h, IR tmax 3.0 h, S_MAX 48 h, public limits 2 h 5-30 %, 6 h 25-55 %, 24 h 85-100 %
-   target (Orange Book curve) at the specification times: [ 16.   45.4 100. ] %
-   public: stretched theta 0.850-1.695, edges 1.087 (fast), 0.724 (slow), family 0.724-1.087 | any shape 0.448-1.644
-   +/-10 : stretched theta 0.845-1.217, edges 1.090 (fast), 0.896 (slow), family 0.896-1.090 | any shape 0.477-1.639
-   +/-5  : stretched theta 0.915-1.096, edges 1.048 (fast), 0.951 (slow), family 0.951-1.048 | any shape 0.511-1.614
-   No.1  (originator) Cmax/target 0.867 | at spec times [15.5 33.5 95.7] | public in, +/-10 OUT, +/-5 OUT | best stretched copy theta 1.215, max residual  3.3 points, its Cmax 0.897 (actual - stretched -0.030) | between the stretched edges
-   No.2               Cmax/target 0.798 | at spec times [ 25.8  47.4 100. ] | public in, +/-10 in, +/-5 OUT | best stretched copy theta 1.004, max residual 10.3 points, its Cmax 0.998 (actual - stretched -0.200) | between the stretched edges
-   No.3               Cmax/target 0.881 | at spec times [ 18.4  33.5 100. ] | public in, +/-10 OUT, +/-5 OUT | best stretched copy theta 1.174, max residual  3.7 points, its Cmax 0.915 (actual - stretched -0.034) | between the stretched edges
-   No.4               Cmax/target 1.103 | at spec times [15.5 38.  98.6] | public in, +/-10 in, +/-5 OUT | best stretched copy theta 1.056, max residual  7.1 points, its Cmax 0.970 (actual - stretched +0.132) | ABOVE the fast stretched edge
-
-SUMMARY 14 products: all in the public limits: True; Cmax/target 0.798-1.103
-  in +/-10: 10, in +/-5: 4 (originators in +/-5: 1 of 3)
-  max residual of the best stretched copy: originators 2.9, 1.9, 3.3 points; 11 products at most 6 points (1.9-5.1), Cmax minus that of the stretched copy -0.036 to +0.059
+SUMMARY 10 products: all in the public limits: True; Cmax/target 0.874-1.025
+  in +/-10: 8, in +/-5: 4 (originators in +/-5: 1 of 2)
+  max residual of the best stretched copy: originators 2.9, 1.9 points; 9 products at most 6 points (1.9-5.1), Cmax minus that of the stretched copy -0.036 to +0.059
   not a stretched copy: valproate ER tab A No.3 max residual 9.4 points, Cmax 0.874, minus stretched copy -0.160, BELOW the slow stretched edge
-  not a stretched copy: diltiazem ER cap No.2 max residual 10.3 points, Cmax 0.798, minus stretched copy -0.200, between the stretched edges
-  not a stretched copy: diltiazem ER cap No.4 max residual 7.1 points, Cmax 1.103, minus stretched copy +0.132, ABOVE the fast stretched edge
-  outside the range of the stretched edges for the public limits: valproate ER tab A No.3 0.874 (BELOW the slow stretched edge); diltiazem ER cap No.4 1.103 (ABOVE the fast stretched edge)
+  outside the range of the stretched edges for the public limits: valproate ER tab A No.3 0.874 (BELOW the slow stretched edge)

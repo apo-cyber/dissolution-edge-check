@@ -39,7 +39,7 @@ No measured data of the author's or of any company are used. The inputs are publ
   quality re-evaluation, with half-lives and immediate-release t_max from package inserts.
 - `code/reference_curves.py`: originator dissolution curves read from the figures reprinted in the Japanese quality
   information collection (Orange Book); for valproate and diltiazem, from the vector figures of the quality review.
-- `code/data/nihs/*.json`: curves of 14 marketed products (disopyramide, valproate, diltiazem), from the Japanese
+- `code/data/nihs/*.json`: curves of 10 marketed products (disopyramide, valproate), from the Japanese
   generic-drug quality review (reports published by the PMDA).
 
 `code/SOURCES.md` gives each source, page and figure. The source documents are not redistributed. `code/curve_overlays.py`
@@ -49,7 +49,9 @@ used in this version.
 
 ## Versions
 
-- 1.0.0 (2026-12-13): the version of the paper submitted to *The AAPS Journal* (Tutorial).
+- 1.0.1 (2026-12-13): the marketed-product analysis is limited to the disopyramide and valproate products (10); the
+  diltiazem ER capsule products are left out. The diltiazem specification and Orange Book curve are still analysed.
+- 1.0.0 (2026-12-13): first version.
 
 ## Licence and citation
 

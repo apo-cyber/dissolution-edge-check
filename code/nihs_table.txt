@@ -9,11 +9,7 @@ Disopyramide   7  0.985  1.123    4.5     5.3     0.950  +0.034  0.146      0.17
 Valproate      1  0.988  0.940    1.9     2.7     1.023  -0.036  0.062      0.086       yes    | -0.037  below    | -0.036 in     | in
 Valproate      2  1.018  1.101    4.0     4.3     0.962  +0.056  0.128      0.138       yes    | +0.012  below    | +0.056 in     | in
 Valproate      3  0.874  0.914    9.4    10.6     1.034  -0.160  0.304      0.341       yes    | -0.038  below    | -0.160 below  | below
-Diltiazem      1  0.867  1.215    3.3     7.9     0.897  -0.030  0.110      0.263       yes    | -0.030  in       | -0.030 in     | in
-Diltiazem      2  0.798  1.004   10.3    10.4     0.998  -0.200  0.344      0.346       yes    | -0.200  in       | -0.200 in     | in
-Diltiazem      3  0.881  1.174    3.7     6.6     0.915  -0.034  0.124      0.220       yes    | -0.034  in       | -0.034 in     | in
-Diltiazem      4  1.103  1.056    7.1     7.1     0.970  +0.132  0.237      0.237       yes    | +0.132  above    | +0.132 above  | above
-S_MAX 1.25 x: edges (slow, fast) Disopyramide 1.043-1.354; Valproate 1.073-1.131; Diltiazem 0.724-1.087 | 11 within 6 points: diff -0.037 to +0.014, between the edges 2; the others: Valproate No.3 -0.038 below, Diltiazem No.2 -0.200 in, Diltiazem No.4 +0.132 above
-S_MAX 1.5 x: edges (slow, fast) Disopyramide 0.899-1.301; Valproate 0.922-1.100; Diltiazem 0.724-1.087 | 11 within 6 points: diff -0.036 to +0.056, between the edges 11; the others: Valproate No.3 -0.160 below, Diltiazem No.2 -0.200 in, Diltiazem No.4 +0.132 above
-S_MAX 2.0 x: edges (slow, fast) Disopyramide 0.835-1.282; Valproate 0.922-1.100; Diltiazem 0.724-1.087 | 11 within 6 points: diff -0.036 to +0.059, between the edges 11; the others: Valproate No.3 -0.160 below, Diltiazem No.2 -0.200 in, Diltiazem No.4 +0.132 above
-ratio |diff| / (L * eps at the sampling times), S_MAX 1.5 x: median 0.29, largest 0.58
+S_MAX 1.25 x: edges (slow, fast) Disopyramide 1.043-1.354; Valproate 1.073-1.131 | 9 within 6 points: diff -0.037 to +0.014, between the edges 0; the others: Valproate No.3 -0.038 below
+S_MAX 1.5 x: edges (slow, fast) Disopyramide 0.899-1.301; Valproate 0.922-1.100 | 9 within 6 points: diff -0.036 to +0.056, between the edges 9; the others: Valproate No.3 -0.160 below
+S_MAX 2.0 x: edges (slow, fast) Disopyramide 0.835-1.282; Valproate 0.922-1.100 | 9 within 6 points: diff -0.036 to +0.059, between the edges 9; the others: Valproate No.3 -0.160 below
+ratio |diff| / (L * eps at the sampling times), S_MAX 1.5 x: median 0.28, largest 0.58
