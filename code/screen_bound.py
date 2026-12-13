@@ -69,8 +69,8 @@ def main():
             ratio_samp.append(abs(r - cst) / (L * o.fun))
             print(f"  No.{i + 1}: eps {100 * o.fun:4.1f} points at the sampling times ({100 * sup_all:4.1f} on the interpolated curves), "
                   f"bound {L * o.fun:.3f} ({L * sup_all:.3f}), actual |Cmax diff| {abs(r - cst):.3f}, Cmax {r:.3f}")
-    print(f"\nlargest ratio |Cmax diff| / (L * eps at the sampling times) over the 14 products: {max(ratio_samp):.3f}")
-    print(f"largest ratio sup_t|C_F - C_G| / (2 g_max sup|F - G|) over the 14 products: {worst_ratio:.3f} (must be <= 1)")
+    print(f"\nlargest ratio |Cmax diff| / (L * eps at the sampling times) over the {len(ratio_samp)} products: {max(ratio_samp):.3f}")
+    print(f"largest ratio sup_t|C_F - C_G| / (2 g_max sup|F - G|) over the {len(ratio_samp)} products: {worst_ratio:.3f} (must be <= 1)")
 
 
 if __name__ == "__main__":

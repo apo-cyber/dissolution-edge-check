@@ -7,7 +7,7 @@ import json, re, statistics as st, numpy as np
 from nihs_case import H, SMAX_FACTOR
 from public_specs import P
 
-rows = [l.split() for l in open("nihs_table.txt") if re.match(r"^(Disopyramide|Valproate|Diltiazem)\s+\d", l)]
+rows = [l.split() for l in open("nihs_table.txt") if re.match(r"^(Disopyramide|Valproate)\s+\d", l)]
 close = [(r[0], r[1], abs(float(r[7])) / float(r[8])) for r in rows if float(r[4]) < 6]
 close_c = [abs(float(r[7])) / float(r[9]) for r in rows if float(r[4]) < 6]
 print(f"ratio |diff| / (L * eps at the sampling times), S_MAX 1.5 x: close products (eps < 6 points): n = {len(close)}, "

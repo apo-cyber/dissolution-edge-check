@@ -22,5 +22,5 @@ Marketed products: eps at the sampling times, bound L*eps, and the actual |Cmax 
   No.2: eps  4.0 points at the sampling times ( 4.3 on the interpolated curves), bound 0.128 (0.138), actual |Cmax diff| 0.056, Cmax 1.018
   No.3: eps  9.4 points at the sampling times (10.6 on the interpolated curves), bound 0.304 (0.341), actual |Cmax diff| 0.160, Cmax 0.874
 
-largest ratio |Cmax diff| / (L * eps at the sampling times) over the 14 products: 0.577
-largest ratio sup_t|C_F - C_G| / (2 g_max sup|F - G|) over the 14 products: 0.593 (must be <= 1)
+largest ratio |Cmax diff| / (L * eps at the sampling times) over the 10 products: 0.577
+largest ratio sup_t|C_F - C_G| / (2 g_max sup|F - G|) over the 10 products: 0.593 (must be <= 1)

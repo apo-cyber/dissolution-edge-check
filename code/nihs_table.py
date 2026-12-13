@@ -1,4 +1,4 @@
-"""Product-level table of the 14 marketed products (Table VI) and the sensitivity of the shape check to the completion
+"""Product-level table of the marketed products (10 from version 1.0.1) (Table VI) and the sensitivity of the shape check to the completion
 time S_MAX (1.25, 1.5 and 2 times the last specification time). Uses nihs_case.run. Output: nihs_table.txt.
 Columns at S_MAX = 1.5 x: predicted Cmax / target, theta of the closest stretched copy, eps at the sampling times and on
 the whole (linearly interpolated, completed) curves, Cmax of the copy, the difference, the bound L*eps for both eps,
@@ -12,7 +12,7 @@ res = {}
 for f in (1.25, 1.5, 2.0):
     with contextlib.redirect_stdout(io.StringIO()):
         res[f] = run(f)
-short = {"disopyramide ER tab": "Disopyramide", "valproate ER tab A": "Valproate", "diltiazem ER cap": "Diltiazem"}
+short = {"disopyramide ER tab": "Disopyramide", "valproate ER tab A": "Valproate"}
 pos = lambda x: {"b": "in", "A": "above", "B": "below"}[x[8][0]]
 print("Product   No.  Cmax   theta  eps_samp eps_curve  copyCmax  diff    L*eps_samp L*eps_curve copy_in | diff(1.25) pos(1.25) | diff(2) pos(2) | pos(1.5)")
 rat = []
